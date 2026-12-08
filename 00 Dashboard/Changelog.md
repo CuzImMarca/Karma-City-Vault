@@ -1,0 +1,20 @@
+---
+type: dashboard
+project: Karma-City
+tags:
+  - karma-city
+---
+
+# Changelog
+
+## 2026-12-08
+- Entwicklungsregeln in CLAUDE.md: Arbeitsablauf (A1–A4), Fertig-Regeln (F1–F4) System-Steckbrief (S1–S4) Bau-Regeln Sicherheit (B1–B8), Code-Aufbau (B9–B16) und Spielregeln (G1–G4). Regelwerk komplett.
+- Vault an Regeln angepasst: System Template gelöscht (Steckbrief steht im Code), Feature Template mit Pflichtfragen aus G2, Spielkonzept-Technikteil als Entwurf markiert und Sicherheitsregeln auf CLAUDE.md verwiesen.
+
+## 2026-12-07
+- Spielkonzept auf Hood-Stil umgestellt: Bankraub gestrichen, dafür Straßenraub, Geldautomat und Lager-Überfall. Crew-Reviere einheitlich ab −2. Regel: keine Drogen.
+- Idea Inbox: Fraktionen (Gebiete pro Server) und Passivmodus.
+- Projektgerüst: Rojo, Git (`main`, GitHub privat), Ordner `src/`, Studio-Place veröffentlicht und per Rojo verbunden. Vault ist Hauptquelle fürs Konzept, Claude-Doc nur zum Teilen.
+
+## 2026-12-06
+- Projekt angelegt: Projektordner, Vault, [[Spielkonzept]], [[Roadmap]]

@@ -1,0 +1,19 @@
+---
+type: ideas
+project: Karma-City
+tags:
+  - karma-city
+  - ideas
+---
+
+# Idea Inbox
+
+Neue Ideen hier sammeln, bevor sie ins [[Spielkonzept]] wandern.
+
+- **yoruskills (2026-12-07):** https://github.com/yorusd1/yoruskills – Blender-Skills für die Stufe „Schön“: Gebäude-Baukasten (`environment-artist`), Autos (`vehicle`), Animationen aus Videos für R15/R6 (`video-to-roblox-mocap`). Erst nach Phase 1 ansehen.
+- **Fraktionen (2026-12-07):** Gründen kostenlos oder für Ingame-Geld, nie für Robux. Fraktionslevel schaltet frei: schwerere Missionen, größeres Fraktionskonto, mehr Mitglieder, mehr Rollen. Gebiete (Straßen, Läden) einnehmen → Schutzgeld als passives Einkommen, Kämpfe um etwas statt sinnloser Schießereien. Erweitert die „Crew-Reviere“ im [[Spielkonzept]]. Entschieden: Gebiete gelten **pro Server** und nur, solange die Fraktion dort ist; global bleiben Level, Konto, Mitglieder (2026-12-07). Gehört in Phase 3.
+- **Geldtransporter (2026-12-07):** NPC-Transporter fahren eine feste Route und füllen Geldautomaten auf. Ausrauben nur beim Halt am Automaten (Wachen, Tresor aufbrechen), Stufe −2, Crew-Aktion, 3–4 Sterne. Selten (zufälliges Ereignis), damit es besonders bleibt. Geldautomaten selbst stehen schon im Konzept (−1). Fahrende NPC-Autos sind aufwendig → frühestens Phase 3.
+  - Variante des Nutzers: Transporter hat eine HP-Leiste, bei 0 HP springen die Türen auf → looten. Vorschlag dazu: Bewegung „auf Schienen“ entlang fester Wegpunkte (keine Fahrphysik), hält an, wenn etwas im Weg ist (Straße blockieren als Taktik). Ab erstem Treffer stiller Alarm an die Polizei; bei 0 HP bleibt er stehen. Schaden nur durch Waffen, nicht durch Rammen; HP so hoch, dass es eine Crew braucht. Beute begrenzt und wird aufgeteilt. (Die drei Regeln sind vom Nutzer bestätigt, 2026-12-07.)
+- **Graffiti (2026-12-07):** Spraydose kaufen, nur vorgefertigte Motive sprühen (kein freies Malen, sonst Moderationsproblem). Kleine Straftat: leicht Karma runter, 1 Stern wenn Polizei es sieht. Crew-Tags markieren Reviere, Sprühen im fremden Revier = Provokation. Gegenstück: Reinigungsjob (passt zu Sozialstunden). Mischlösung: Spieler-Graffiti zuerst und mit Bonus, NPC-Graffiti füllen automatisch auf, wenn zu wenige da sind. Limits: Höchstzahl pro Spieler/Server, verschwinden nach Zeit.
+  - Bestätigt (2026-12-07): kein Wert „Ansehen“ (läuft über Karma und Fraktions-XP), nur vorgefertigte Motive, Limits. Offen zum Ausarbeiten: Reviere markieren, Karma/Fahndung, Fraktions-XP.
+- **Passivmodus (2026-12-07):** Per Knopf an, damit man in Ruhe legale Jobs farmen kann, ohne angegriffen zu werden. Mindestdauer an: 1–2 Min. Nach dem Ausschalten 5 Min Cooldown bis zum erneuten Einschalten. Vorschläge zum Missbrauchsschutz siehe Chat: nicht mit Fahndung/im Kampf/beim Raub einschaltbar, Einschalt-Countdown, keine Verbrechen und keine Polizei-/Fraktionsaktionen im Modus, keine Kollision mit anderen Spielern, sichtbares Symbol.

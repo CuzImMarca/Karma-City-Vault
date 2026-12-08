@@ -1,0 +1,4 @@
+# Obsidian: Fensterzustand und Papierkorb nicht sichern
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/

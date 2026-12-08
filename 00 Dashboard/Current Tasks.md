@@ -1,0 +1,22 @@
+---
+type: dashboard
+project: Karma-City
+updated: 2026-12-08
+tags:
+  - karma-city
+---
+
+# Current Tasks
+
+## Als Nächstes
+- [x] Regelwerk: Arbeitsablauf, Fertig-Regeln, Steckbrief, Bau-Regeln, Spielregeln (in CLAUDE.md)
+- [ ] Offene Fragen aus dem [[Spielkonzept#Offene Fragen]] klären
+- [ ] Phase 1 planen ([[Roadmap]])
+
+## Offene Fragen
+- [ ] Arbeitstitel und Schauplatz der Stadt (Land, Epoche, Stil)?
+- [ ] Karma-Stufe für alle sichtbar (Namensfarbe) oder nur Fahndungsstufe für Polizisten?
+- [ ] Servergröße: 24 bis 30 Spieler oder mehr?
+- [ ] Wie viele Grundstücke pro Server?
+- [ ] Welche Gamepasses, ohne Pay-to-Win?
+- [ ] Grafikstil: realistische Materialien (Wunsch des Nutzers 2026-12-07). Zu klären: Handy-Leistung, Lichtstil, eigene Texturen (generieren) vs. Roblox-Materialien. Betrifft Stufe „Schön“, Stil-Guide vorher festlegen.
