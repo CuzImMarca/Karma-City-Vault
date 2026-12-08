@@ -1,7 +1,7 @@
 ---
 type: dashboard
 project: Karma-City
-updated: 2026-12-06
+updated: 2026-12-08
 tags:
   - karma-city
 ---
@@ -20,3 +20,5 @@ Projektordner: `E:\Projects\[Roblox]\Karma-City`. Er liegt nicht im Vault; Wikil
 | `docs/` | Technik (noch leer) | – |
 
 Online-Fassung des Spielkonzepts (Claude-Dokument): https://claude.ai/artifact/Ne4NXMbNLsMwxRvJV9fyn9 – nur Kopie zum Teilen, kann veraltet sein. Hauptquelle ist [[Spielkonzept]] im Vault (2026-12-07).
+
+Sicherung (2026-12-08): Vault in Git, privates Repo https://github.com/CuzImMarca/Karma-City-Vault. Projekt: https://github.com/CuzImMarca/Karma-City.
