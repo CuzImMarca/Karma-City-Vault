@@ -13,7 +13,8 @@ tags:
 - [ ] Offene Fragen aus dem [[Spielkonzept#Offene Fragen]] klären
 - [x] Phase 1 planen ([[Roadmap]])
 - [x] Phase 1, Schritt 1: Grundgerüst (Lader, Netzwerk-Modul)
-- [ ] Phase 1, Schritt 2: Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
+- [x] Phase 1, Schritt 2: Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
+- [ ] Phase 1, Schritt 3: Kern (Karma und Fahndung → Ladenraub → Polizei → Festnahme, Gefängnis)
 
 ## Offene Fragen
 - [ ] Arbeitstitel und Schauplatz der Stadt (Land, Epoche, Stil)?

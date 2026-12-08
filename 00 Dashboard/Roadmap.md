@@ -15,7 +15,7 @@ Jede Phase endet mit einem Test an echten Spielern. Erst wenn das Abschlusskrite
 Fertig, wenn: Ein Raub gegen Spieler-Polizei macht im Test Spaß.
 Reihenfolge (2026-12-08): erst den Kern auf einem kleinen Test-Gelände testen, dann die Stadt.
 1. [x] Grundgerüst: Lader und Netzwerk-Modul (Regeln B9, B10, B12)
-2. [ ] Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
+2. [x] Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
 3. [ ] Kern: Karma und Fahndung → Ladenraub in Phasen → Polizei (Spieler) → Festnahme, Gefängnis. Daten zuerst nur im Speicher.
 4. [ ] Test mit echten Spielern: Macht der Raub Spaß?
 5. [ ] Karten-Plan in 2D (Viertel, Straßen, wichtige Orte, Wege dazwischen, Begründung pro Platz), braucht vorher Servergröße
