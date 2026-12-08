@@ -12,6 +12,7 @@ tags:
 - Vault an Regeln angepasst: System Template gelöscht (Steckbrief steht im Code), Feature Template mit Pflichtfragen aus G2, Spielkonzept-Technikteil als Entwurf markiert und Sicherheitsregeln auf CLAUDE.md verwiesen.
 - Vault per Git auf GitHub gesichert (privat).
 - Roadmap Phase 1 neu sortiert: erst Kern (Raub gegen Polizei) auf Test-Gelände, dann Stadt, Jobs, Haus, Speichern. Phase 3: Lager-Überfall statt Bankraub.
+- Phase 1, Schritt 1: Grundgerüst fertig. Lader (Init/Start) und Netzwerk-Modul, das Client-Anfragen auf Typ, Anzahl und Tempo prüft (in Studio getestet).
 
 ## 2026-12-07
 - Spielkonzept auf Hood-Stil umgestellt: Bankraub gestrichen, dafür Straßenraub, Geldautomat und Lager-Überfall. Crew-Reviere einheitlich ab −2. Regel: keine Drogen.

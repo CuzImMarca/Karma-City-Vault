@@ -12,7 +12,8 @@ tags:
 - [x] Regelwerk: Arbeitsablauf, Fertig-Regeln, Steckbrief, Bau-Regeln, Spielregeln (in CLAUDE.md)
 - [ ] Offene Fragen aus dem [[Spielkonzept#Offene Fragen]] klären
 - [x] Phase 1 planen ([[Roadmap]])
-- [ ] Phase 1, Schritt 1: Grundgerüst (Lader, Netzwerk-Modul)
+- [x] Phase 1, Schritt 1: Grundgerüst (Lader, Netzwerk-Modul)
+- [ ] Phase 1, Schritt 2: Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
 
 ## Offene Fragen
 - [ ] Arbeitstitel und Schauplatz der Stadt (Land, Epoche, Stil)?
