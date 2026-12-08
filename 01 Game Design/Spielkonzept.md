@@ -38,6 +38,7 @@ Ein Open-World-City-RPG für Roblox, in dem dein **Karma** bestimmt, welche Seit
 - Anfänger mit neutralem Karma sind geschützt.
 
 ## Karma-System und Fahndung
+Details und Entscheidungen: [[Karma und Fahndung]].
 
 Zwei getrennte Werte: **Karma** ist der dauerhafte Ruf (−1000 bis +1000, gespeichert), die **Fahndungsstufe** (Heat, 0 bis 5 Sterne) gilt nur für die aktuelle Session. Polizisten dürfen nur Spieler mit Fahndungsstufe festnehmen.
 
@@ -48,8 +49,8 @@ Zwei getrennte Werte: **Karma** ist der dauerhafte Ruf (−1000 bis +1000, gespe
 | +3 | 600 bis 1000 | Held | Polizei-Kommissar, Chefarzt, Kopfgelder auf gesuchte Kriminelle, Elite-Ausrüstung |
 | +2 | 300 bis 599 | Angesehen | Polizist, Arzt |
 | +1 | 100 bis 299 | Anständig | Mechaniker, Taxi, Lieferfahrer, Sanitäter-Ausbildung |
-| 0 | −99 bis 99 | Neutral | Einstiegsjobs, Anfängerschutz |
-| −1 | −100 bis −299 | Kleinkriminell | Straßenraub, Taschendiebstahl, Ladenraub, Geldautomat knacken, Autoknacken, Hehler |
+| 0 | −99 bis 99 | Neutral | Einstiegsjobs, Taschendiebstahl (Einstieg ins Minus), Anfängerschutz |
+| −1 | −100 bis −299 | Kleinkriminell | Straßenraub, Ladenraub, Geldautomat knacken, Autoknacken, Hehler |
 | −2 | −300 bis −599 | Gangster | Juwelier, Hauseinbruch, Schmuggel, Geldwäsche, Crew-Reviere |
 | −3 | −600 bis −1000 | Unterwelt | Lager-Überfall, Kopfgeldaufträge, eigenes Hehler-Netz |
 
@@ -115,7 +116,7 @@ Jeder Raub löst einen Alarm aus, der bei allen Polizisten im Dienst auf Karte u
 
 | Verbrechen | Ab Stufe | Fahndung | Ablauf |
 |---|---|---|---|
-| Taschendiebstahl | −1 | 1 Stern | NPCs oder Spieler unbemerkt bestehlen |
+| Taschendiebstahl | 0 | 1 Stern | NPCs oder Spieler unbemerkt bestehlen |
 | Straßenraub | −1 | 2 Sterne | NPC oder Spieler mit Waffe bedrohen, Bargeld abnehmen |
 | Geldautomat knacken | −1 | 2 Sterne | Minispiel, Bargeld fällt heraus |
 | Ladenraub | −1 | 2 Sterne | Kasse leeren, stiller Alarm |

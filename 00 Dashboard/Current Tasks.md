@@ -18,7 +18,7 @@ tags:
 
 ## Offene Fragen
 - [ ] Arbeitstitel und Schauplatz der Stadt (Land, Epoche, Stil)?
-- [ ] Karma-Stufe für alle sichtbar (Namensfarbe) oder nur Fahndungsstufe für Polizisten?
+- [ ] Karma-Stufe für alle sichtbar (Namensfarbe)? (Fahndung entschieden 2026-12-09: nur Polizisten, ab 3 Sternen alle, siehe [[Karma und Fahndung]])
 - [ ] Servergröße: 24 bis 30 Spieler oder mehr?
 - [ ] Wie viele Grundstücke pro Server?
 - [ ] Welche Gamepasses, ohne Pay-to-Win?
