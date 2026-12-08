@@ -1,7 +1,7 @@
 ---
 type: dashboard
 project: Karma-City
-updated: 2026-12-06
+updated: 2026-12-08
 tags:
   - karma-city
   - roadmap
@@ -13,15 +13,17 @@ Jede Phase endet mit einem Test an echten Spielern. Erst wenn das Abschlusskrite
 
 ## Phase 1 – Kern (MVP)
 Fertig, wenn: Ein Raub gegen Spieler-Polizei macht im Test Spaß.
-- [ ] Karten-Plan in 2D (Viertel, Straßen, wichtige Orte, Wege dazwischen, Begründung pro Platz), braucht vorher Servergröße
-- [ ] Stadt-Blockout (graue 3D-Skizze nach dem Karten-Plan)
-- [ ] Spielstand speichern
-- [ ] Karma und Fahndung
-- [ ] 2 zivile Jobs
-- [ ] Polizei + NPC-Ersatz
-- [ ] Ladenraub in Phasen
-- [ ] Festnahme, Gefängnis
-- [ ] Haus mit 3 Upgrades
+Reihenfolge (2026-12-08): erst den Kern auf einem kleinen Test-Gelände testen, dann die Stadt.
+1. [ ] Grundgerüst: Lader und Netzwerk-Modul (Regeln B9, B10, B12)
+2. [ ] Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
+3. [ ] Kern: Karma und Fahndung → Ladenraub in Phasen → Polizei (Spieler) → Festnahme, Gefängnis. Daten zuerst nur im Speicher.
+4. [ ] Test mit echten Spielern: Macht der Raub Spaß?
+5. [ ] Karten-Plan in 2D (Viertel, Straßen, wichtige Orte, Wege dazwischen, Begründung pro Platz), braucht vorher Servergröße
+6. [ ] Stadt-Blockout (graue 3D-Skizze nach dem Karten-Plan)
+7. [ ] 2 zivile Jobs
+8. [ ] Haus mit 3 Upgrades
+9. [ ] NPC-Polizei als Ersatz
+10. [ ] Spielstand speichern (DataStore hinter dem Daten-System)
 
 ## Phase 2 – Rollen
 Fertig, wenn: Ärzte und Polizei werden gebraucht.
@@ -37,7 +39,7 @@ Fertig, wenn: Stufe −3 lohnt sich, ohne Frust für die Opfer.
 - [ ] Schmuggel
 - [ ] Hauseinbruch
 - [ ] Geldwäsche
-- [ ] Bankraub mit Crew
+- [ ] Lager-Überfall mit Crew
 - [ ] Kopfgeld-Brett
 
 ## Phase 4 – Langzeit
