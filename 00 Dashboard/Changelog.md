@@ -12,6 +12,7 @@ tags:
 - Karma und Fahndung gebaut: Test-Anzeige oben (Karma, Stufe, Sterne), Chat-Befehle `/karma <Zahl>` und `/sterne <Zahl>`, Sterne bauen nach 60 s ab.
 - Idee: Ränge oder wählbare Titel über dem Kopf (Idea Inbox).
 - Mechanik-Blatt [[Ladenraub]] bestätigt: 10 s Kasse halten, stiller Alarm nach 20 s, Beute als Zahl, Abgabestelle weit weg.
+- Mechanik-Blatt [[Polizei]] bestätigt: Dienst in der Wache ab +2, Alarm mit Marker, Gesuchte ab 3 Sternen durch Wände sichtbar.
 - Ladenraub gebaut: Kasse 10 s halten, stiller Alarm nach 20 s, Beute und Schwarzgeld in der Test-Anzeige, Abgabestelle im Test-Gelände.
 
 ## 2026-12-08
