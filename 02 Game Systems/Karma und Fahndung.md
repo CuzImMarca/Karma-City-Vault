@@ -64,18 +64,20 @@ Genaue Werte später in `Config/KarmaConfig.luau` (Regel B13).
 - Daten-System (hält Karma, später gespeichert)
 
 ## Einstieg ins Minus
-- Ein kleines Verbrechen ist schon bei Stufe 0 offen, z. B. Taschendiebstahl (−5). Ladenraub bleibt ab Stufe −1. **(Entschieden 2026-12-09)**
+- Ein kleines Verbrechen ist schon bei Stufe 0 offen: Taschendiebstahl, −10 Karma (10 Taten bis Stufe −1). Ladenraub bleibt ab Stufe −1. **(Entschieden 2026-12-09)**
 
 ## Optik
 - Fahndungssterne sehen nur Polizisten. Ab 3 Sternen sehen sie alle. **(Entschieden 2026-12-09)**
 
+## Gesuchte töten
+- Wer einen Gesuchten tötet und kein Polizist ist, wird selbst gesucht. **(Entschieden 2026-12-09)**
+  - Der Täter bekommt so viele Sterne wie das Opfer hatte, mindestens 1 (gleiche Regel wie beim Verbrechen: höherer Wert aus diesen Sternen und „bisherige + 1“). **(Vorschlag)**
+  - Folge: Der Freunde-Trick verschiebt die Fahndung nur auf einen anderen Spieler, sie verschwindet nicht.
+
+## Spieltest Phase 1
+- Taschendiebstahl kommt erst später. Für den Spieltest gibt es einen Test-Befehl, der Karma setzt. **(Entschieden 2026-12-09)**
+  - Nur der Besitzer des Spiels darf ihn benutzen, geprüft auf dem Server (Regel B1, B2). **(Vorschlag)**
+  - Wird auch für den Polizei-Test gebraucht (+300 Karma, Jobs kommen erst in Schritt 7).
+
 ## Offene Fragen
-1. **Freunde löschen die Fahndung:** Ein Crew-Mitglied erschießt den Gesuchten, und die Fahndung ist weg. Einen gesuchten Spieler zu töten kostet laut Konzept kein Karma, der Trick ist also gratis.
-   - a) Nur der Tod durch einen Polizisten setzt die Fahndung auf 0, sonst bleibt sie.
-   - b) Wer einen Gesuchten tötet und kein Polizist ist, bekommt selbst Fahndung.
-   - c) So lassen und beim Spieltest beobachten.
-2. **Weg ins Minus dauert lange:** Mit Taschendiebstahl (−5) braucht man 20 Taten bis −100 und damit bis zum Ladenraub. Ist das gewollt, oder soll Taschendiebstahl mehr Karma kosten?
-3. **Taschendiebstahl fehlt in Phase 1:** In der Roadmap steht für Phase 1 nur Ladenraub. Ohne Taschendiebstahl kommt im Spieltest niemand an den Ladenraub, außer per Test-Befehl, der Karma setzt.
-   - a) Taschendiebstahl kommt mit in Phase 1 (eigenes Blatt).
-   - b) Für den Spieltest reicht ein Test-Befehl (nur in Studio und auf privaten Test-Servern aktiv).
-- Für den Polizei-Test braucht es sowieso einen Test-Befehl (+300 Karma = 60 Job-Schichten, Jobs kommen erst in Schritt 7).
+- Keine. Alle Punkte mit **(Vorschlag)** brauchen noch dein OK, dann wird das Blatt „Bestätigt“.

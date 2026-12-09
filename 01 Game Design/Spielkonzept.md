@@ -64,7 +64,7 @@ Je tiefer im Minus, desto mehr bringt jedes Verbrechen: Beute-Multiplikator von 
 | Spieler wiederbeleben (Arzt) | +15 |
 | Gesuchten Spieler festnehmen | +20 |
 | Gestohlene Ware zurückbringen | +10 |
-| Ladenraub / Taschendiebstahl | −15 / −5 |
+| Ladenraub / Taschendiebstahl | −15 / −10 |
 | Juwelier, Einbruch, Schmuggelfahrt | −30 bis −50 |
 | Lager-Überfall, Kopfgeldauftrag | −80 bis −120 |
 | Neutralen, nicht gesuchten Spieler töten | −150 und sofort 3 Sterne |
