@@ -15,6 +15,10 @@ tags:
 - [x] Phase 1, Schritt 1: Grundgerüst (Lader, Netzwerk-Modul)
 - [x] Phase 1, Schritt 2: Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
 - [ ] Phase 1, Schritt 3: Kern (Karma und Fahndung → Ladenraub → Polizei → Festnahme, Gefängnis)
+  - [x] Karma und Fahndung (mit Test-Befehlen und Test-Anzeige)
+  - [ ] Ladenraub
+  - [ ] Polizei
+  - [ ] Festnahme, Gefängnis
 
 ## Offene Fragen
 - [ ] Arbeitstitel und Schauplatz der Stadt (Land, Epoche, Stil)?
