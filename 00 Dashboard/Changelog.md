@@ -11,6 +11,7 @@ tags:
 - Polizei gebaut: Teams Bürger/Polizei, Dienst-Knopf in der Wache (ab +2, ohne Fahndung, 30 Min Sperre bei Karma-Absturz), Respawn in der Wache, Raub-Alarm mit Marker, Sterne über dem Kopf (Polizisten immer, alle ab 3, Polizei ab 3 durch Wände).
 - Meldungen unten rechts (grün/rot/grau) für Dienst antreten, beenden, abgelehnt mit Grund und Dienst verloren. Regel B2 ergänzt: normale Spielregeln bekommen eine Meldung, nur Cheat-Anfragen bleiben still.
 - Idee: Polizei-Panel für aktive Räuber statt großer Alarm-Anzeige (Idea Inbox).
+- Mechanik-Blatt [[Festnahme und Gefängnis]] bestätigt: Taser (30 Studs, 5 s), Handschellen, Haft 1 Min pro Stern, Aufgeben halbiert. Idee: Trainings (Ausdauer, Stärke, Schießen).
 
 ## 2026-12-09
 - Mechanik-Blatt [[Karma und Fahndung]] bestätigt. Neu u. a.: Taschendiebstahl ab Stufe 0 (−10), Fahndung nur für Polizisten sichtbar (ab 3 Sternen für alle), Tod durch andere löscht Fahndung, Täter eines Gesuchten wird selbst gesucht, Test-Befehl für Karma im Spieltest.

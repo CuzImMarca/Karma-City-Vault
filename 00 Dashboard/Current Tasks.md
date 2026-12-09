@@ -19,6 +19,7 @@ tags:
   - [x] Ladenraub
   - [x] Polizei (Alarm und Kopf-Sterne noch mit 2 Spielern testen)
   - [ ] Festnahme, Gefängnis
+- [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen
 - [ ] Arbeitstitel und Schauplatz der Stadt (Land, Epoche, Stil)?
