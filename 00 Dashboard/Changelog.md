@@ -7,6 +7,9 @@ tags:
 
 # Changelog
 
+## 2026-12-09
+- Mechanik-Blatt [[Karma und Fahndung]] bestätigt. Neu u. a.: Taschendiebstahl ab Stufe 0 (−10), Fahndung nur für Polizisten sichtbar (ab 3 Sternen für alle), Tod durch andere löscht Fahndung, Täter eines Gesuchten wird selbst gesucht, Test-Befehl für Karma im Spieltest.
+
 ## 2026-12-08
 - Entwicklungsregeln in CLAUDE.md: Arbeitsablauf (A1–A4), Fertig-Regeln (F1–F4) System-Steckbrief (S1–S4) Bau-Regeln Sicherheit (B1–B8), Code-Aufbau (B9–B16) und Spielregeln (G1–G4). Regelwerk komplett.
 - Vault an Regeln angepasst: System Template gelöscht (Steckbrief steht im Code), Feature Template mit Pflichtfragen aus G2, Spielkonzept-Technikteil als Entwurf markiert und Sicherheitsregeln auf CLAUDE.md verwiesen.
