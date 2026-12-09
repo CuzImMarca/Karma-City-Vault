@@ -12,6 +12,7 @@ tags:
 - Karma und Fahndung gebaut: Test-Anzeige oben (Karma, Stufe, Sterne), Chat-Befehle `/karma <Zahl>` und `/sterne <Zahl>`, Sterne bauen nach 60 s ab.
 - Idee: Ränge oder wählbare Titel über dem Kopf (Idea Inbox).
 - Mechanik-Blatt [[Ladenraub]] bestätigt: 10 s Kasse halten, stiller Alarm nach 20 s, Beute als Zahl, Abgabestelle weit weg.
+- Ladenraub gebaut: Kasse 10 s halten, stiller Alarm nach 20 s, Beute und Schwarzgeld in der Test-Anzeige, Abgabestelle im Test-Gelände.
 
 ## 2026-12-08
 - Entwicklungsregeln in CLAUDE.md: Arbeitsablauf (A1–A4), Fertig-Regeln (F1–F4) System-Steckbrief (S1–S4) Bau-Regeln Sicherheit (B1–B8), Code-Aufbau (B9–B16) und Spielregeln (G1–G4). Regelwerk komplett.
