@@ -17,7 +17,7 @@ tags:
 - [ ] Phase 1, Schritt 3: Kern (Karma und Fahndung → Ladenraub → Polizei → Festnahme, Gefängnis)
   - [x] Karma und Fahndung (mit Test-Befehlen und Test-Anzeige)
   - [x] Ladenraub
-  - [ ] Polizei
+  - [x] Polizei (Alarm und Kopf-Sterne noch mit 2 Spielern testen)
   - [ ] Festnahme, Gefängnis
 
 ## Offene Fragen

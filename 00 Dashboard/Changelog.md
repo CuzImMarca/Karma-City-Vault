@@ -7,6 +7,9 @@ tags:
 
 # Changelog
 
+## 2026-12-10
+- Polizei gebaut: Teams Bürger/Polizei, Dienst-Knopf in der Wache (ab +2, ohne Fahndung, 30 Min Sperre bei Karma-Absturz), Respawn in der Wache, Raub-Alarm mit Marker, Sterne über dem Kopf (Polizisten immer, alle ab 3, Polizei ab 3 durch Wände).
+
 ## 2026-12-09
 - Mechanik-Blatt [[Karma und Fahndung]] bestätigt. Neu u. a.: Taschendiebstahl ab Stufe 0 (−10), Fahndung nur für Polizisten sichtbar (ab 3 Sternen für alle), Tod durch andere löscht Fahndung, Täter eines Gesuchten wird selbst gesucht, Test-Befehl für Karma im Spieltest.
 - Karma und Fahndung gebaut: Test-Anzeige oben (Karma, Stufe, Sterne), Chat-Befehle `/karma <Zahl>` und `/sterne <Zahl>`, Sterne bauen nach 60 s ab.
