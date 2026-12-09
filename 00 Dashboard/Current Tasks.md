@@ -18,7 +18,7 @@ tags:
   - [x] Karma und Fahndung (mit Test-Befehlen und Test-Anzeige)
   - [x] Ladenraub
   - [x] Polizei (Alarm und Kopf-Sterne noch mit 2 Spielern testen)
-  - [ ] Festnahme, Gefängnis
+  - [x] Festnahme, Gefängnis (Taser und Handschellen noch mit 2 Spielern testen)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen
