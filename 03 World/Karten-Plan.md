@@ -11,13 +11,13 @@ tags:
 # Karten-Plan (2D)
 
 **Status:** Bestätigt (2026-12-10)
-Grundlage: 24 Spieler pro Server, US-Stadt heute, 24 Grundstücke. Überarbeitet am 2026-12-10: breitere Straßen und Bürgersteige, Westside und Eastside als Hoods.
+Grundlage: 24 Spieler pro Server, US-Stadt heute, 24 Grundstücke. Überarbeitet am 2026-12-10: breitere Straßen und Bürgersteige, Westside und Eastside als Hoods, danach ca. 30 % kleiner mit Füllgebäuden.
 Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Studio werden daraus erzeugt. x und z im Bild = Roblox-Koordinaten.
 
 ![[Karten-Plan.svg]]
 
 ## Größe und Straßen
-- Stadt ca. 2000 × 2000 Studs, quer durch zu Fuß ca. 130 s (16 Studs/s).
+- Stadt ca. 1460 × 1550 Studs, quer durch zu Fuß ca. 95 s (16 Studs/s). Downtown 3 × 3 Blöcke mit Park in der Mitte.
 - Überall 1 Spur je Richtung.
 - Hauptstraßen 36 Studs, Stadtstraßen 32, Wohnstraßen 40 mit Grünstreifen in der Mitte, Hood-Straßen 52 mit Parkstreifen am Rand.
 - Bürgersteige überall 12 Studs je Seite.
@@ -32,7 +32,7 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 | Eastside (Hood, Nordosten) | Wohnblöcke | Hood am Wasser |
 | Geschäfte (West und Ost) | Deko-Läden | Puffer zwischen Hood und Wohnviertel |
 | Southside (Hood, Süden) | Kiosk, Hehler, Waschsalon, Revier | Illegale Seite, weit weg von der Wache |
-| Highway West | Tankstelle, Diner, Autohaus | Stadtrand, Durchgangsverkehr |
+| Highway West | Tankstelle, Diner, Autohaus, Motel, Waschstraße | Stadtrand, Durchgangsverkehr |
 | Gewerbe West | Deko-Gewerbe | Füllt den Streifen zwischen Highway und Downtown |
 | Industrie und Hafen (Osten) | Lieferdepot, Werkstatt, Lager, Pier | Lange Wege für Lieferungen und Schmuggel |
 
@@ -41,7 +41,7 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 |---|---|---|---|
 | 1 | Spawn im Stadtpark | Neue Spieler starten hier | 1 |
 | 2 | Polizeiwache | Dienst antreten | 1 |
-| 3 | Gefängnis | Haft, nördlich der Wache | 1 |
+| 3 | Gefängnis | Haft, südlich der Wache | 1 |
 | 4 | Krankenhaus | Respawn, später Ärzte | 1 (Respawn) |
 | 5 | Supermarkt 24/7 | Ladenraub, Job „Regale einräumen“ | 1 |
 | 6 | Juwelier | Juwelier-Raub | 2 |
@@ -59,9 +59,9 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 | 18 | Hinterhof (Southside) | Crew-Revierpunkt | 3 |
 
 ## Abstände (zu Fuß)
-- Wache → Supermarkt ca. 40 s, → Tankstelle ca. 42 s, → Kiosk ca. 54 s
-- Raubziele → Hehler 48–71 s (Hehler bewusst weit weg, siehe [[Ladenraub]])
-- Spawn → Wache ca. 25 s
+- Wache → Tankstelle ca. 30 s, → Supermarkt ca. 36 s, → Kiosk ca. 36 s (Luftlinie)
+- Raubziele → Hehler ca. 48–61 s (Hehler bewusst weit weg, siehe [[Ladenraub]])
+- Spawn → Wache ca. 20 s
 - In Phase 1 ohne Autos sind die Wege lang. Beim Spielertest prüfen.
 
 ## Entschieden (2026-12-10)
