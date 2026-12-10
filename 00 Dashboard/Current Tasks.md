@@ -14,11 +14,12 @@ tags:
 - [x] Phase 1 planen ([[Roadmap]])
 - [x] Phase 1, Schritt 1: Grundgerüst (Lader, Netzwerk-Modul)
 - [x] Phase 1, Schritt 2: Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
-- [ ] Phase 1, Schritt 3: Kern (Karma und Fahndung → Ladenraub → Polizei → Festnahme, Gefängnis)
+- [x] Phase 1, Schritt 3: Kern (Karma und Fahndung → Ladenraub → Polizei → Festnahme, Gefängnis)
   - [x] Karma und Fahndung (mit Test-Befehlen und Test-Anzeige)
   - [x] Ladenraub
-  - [x] Polizei (Alarm und Kopf-Sterne noch mit 2 Spielern testen)
-  - [x] Festnahme, Gefängnis (Taser und Handschellen noch mit 2 Spielern testen)
+  - [x] Polizei
+  - [x] Festnahme, Gefängnis
+- [ ] Phase 1, Schritt 4: Karten-Plan in 2D (braucht vorher Servergröße)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen

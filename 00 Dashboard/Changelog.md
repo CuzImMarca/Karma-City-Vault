@@ -13,6 +13,7 @@ tags:
 - Idee: Polizei-Panel für aktive Räuber statt großer Alarm-Anzeige (Idea Inbox).
 - Mechanik-Blatt [[Festnahme und Gefängnis]] bestätigt: Taser (30 Studs, 5 s), Handschellen, Haft 1 Min pro Stern, Aufgeben halbiert. Idee: Trainings (Ausdauer, Stärke, Schießen).
 - Festnahme gebaut: Taser und Handschellen für Polizisten im Dienst, Aufgeben-Knopf (halbe Haft), Zelle mit Countdown, Entlassung vor dem Gefängnis, Test-Befehl `/haft <Min>`.
+- Spielertest ans Ende von Phase 1 verschoben (Roadmap Schritt 10), Zettel [[Spielertest 1]] liegt bereit. Schritt 3 Kern fertig.
 
 ## 2026-12-09
 - Mechanik-Blatt [[Karma und Fahndung]] bestätigt. Neu u. a.: Taschendiebstahl ab Stufe 0 (−10), Fahndung nur für Polizisten sichtbar (ab 3 Sternen für alle), Tod durch andere löscht Fahndung, Täter eines Gesuchten wird selbst gesucht, Test-Befehl für Karma im Spieltest.
