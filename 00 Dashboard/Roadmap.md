@@ -17,7 +17,7 @@ Reihenfolge (2026-12-08): erst den Kern auf einem kleinen Test-Gelände testen, 
 1. [x] Grundgerüst: Lader und Netzwerk-Modul (Regeln B9, B10, B12)
 2. [x] Test-Gelände (grau): 1 Laden, 1 Polizeiwache, 1 Gefängnis
 3. [x] Kern: Karma und Fahndung → Ladenraub in Phasen → Polizei (Spieler) → Festnahme, Gefängnis. Daten zuerst nur im Speicher.
-4. [ ] Karten-Plan in 2D (Viertel, Straßen, wichtige Orte, Wege dazwischen, Begründung pro Platz), braucht vorher Servergröße. Wege und Abstände so planen, dass sie nach dem Spielertest (Schritt 10) noch angepasst werden können (2026-12-10).
+4. [x] Karten-Plan in 2D (Viertel, Straßen, wichtige Orte, Wege dazwischen, Begründung pro Platz), braucht vorher Servergröße. Wege und Abstände so planen, dass sie nach dem Spielertest (Schritt 10) noch angepasst werden können (2026-12-10).
 5. [ ] Stadt-Blockout (graue 3D-Skizze nach dem Karten-Plan)
 6. [ ] 2 zivile Jobs
 7. [ ] Haus mit 3 Upgrades

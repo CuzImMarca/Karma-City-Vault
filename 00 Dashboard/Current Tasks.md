@@ -19,13 +19,14 @@ tags:
   - [x] Ladenraub
   - [x] Polizei
   - [x] Festnahme, Gefängnis
-- [ ] Phase 1, Schritt 4: Karten-Plan in 2D (braucht vorher Servergröße)
+- [x] Phase 1, Schritt 4: Karten-Plan in 2D ([[Karten-Plan]])
+- [ ] Phase 1, Schritt 5: Stadt-Blockout (graue 3D-Skizze nach dem Karten-Plan)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen
-- [ ] Arbeitstitel und Schauplatz der Stadt (Land, Epoche, Stil)?
+- [ ] Arbeitstitel? (Schauplatz entschieden 2026-12-10: US-Stadt heute)
 - [ ] Karma-Stufe für alle sichtbar (Namensfarbe)? (Fahndung entschieden 2026-12-09: nur Polizisten, ab 3 Sternen alle, siehe [[Karma und Fahndung]])
-- [ ] Servergröße: 24 bis 30 Spieler oder mehr?
-- [ ] Wie viele Grundstücke pro Server?
+- [x] Servergröße: 24 Spieler (2026-12-10)
+- [x] Grundstücke: 24, so viele wie Spieler (2026-12-10)
 - [ ] Welche Gamepasses, ohne Pay-to-Win?
 - [ ] Grafikstil: realistische Materialien (Wunsch des Nutzers 2026-12-07). Zu klären: Handy-Leistung, Lichtstil, eigene Texturen (generieren) vs. Roblox-Materialien. Betrifft Stufe „Schön“, Stil-Guide vorher festlegen.

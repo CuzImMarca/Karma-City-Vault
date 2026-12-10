@@ -1,7 +1,7 @@
 ---
 type: world
 project: Karma-City
-status: vorschlag
+status: bestätigt
 updated: 2026-12-10
 tags:
   - karma-city
@@ -10,7 +10,7 @@ tags:
 
 # Karten-Plan (2D)
 
-**Status:** Vorschlag
+**Status:** Bestätigt (2026-12-10)
 Grundlage (entschieden 2026-12-10): 24 Spieler pro Server, US-Stadt heute, 24 Grundstücke, Straßen schon autotauglich.
 
 ![[Karten-Plan.svg]]
@@ -55,6 +55,9 @@ Grundlage (entschieden 2026-12-10): 24 Spieler pro Server, US-Stadt heute, 24 Gr
 - Raubziele → Hehler 31–39 s (Hehler bewusst weit weg, siehe [[Ladenraub]])
 - Spawn → Wache ca. 15 s
 
+## Entschieden (2026-12-10)
+- Jobs in Phase 1: Regale einräumen (Supermarkt, ab 0) und Lieferfahrer (Depot, ab +1, in Phase 1 zu Fuß).
+- Respawn nach dem Tod im Krankenhaus (Gebühr kommt mit dem Geld-System).
+
 ## Offene Fragen
-1. Welche 2 zivilen Jobs in Phase 1? Vorschlag: Regale einräumen (Supermarkt, ab 0) und Lieferfahrer (Depot, ab +1, in Phase 1 zu Fuß).
-2. Respawn nach dem Tod im Krankenhaus (Konzept: „Ausgeblutet → Krankenhaus mit Gebühr“) oder am Spawn-Platz, solange es keine Ärzte gibt?
+- Keine.
