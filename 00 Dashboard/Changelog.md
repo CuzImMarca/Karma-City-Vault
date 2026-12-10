@@ -15,6 +15,7 @@ tags:
 - Festnahme gebaut: Taser und Handschellen für Polizisten im Dienst, Aufgeben-Knopf (halbe Haft), Zelle mit Countdown, Entlassung vor dem Gefängnis, Test-Befehl `/haft <Min>`.
 - Spielertest ans Ende von Phase 1 verschoben (Roadmap Schritt 10), Zettel [[Spielertest 1]] liegt bereit. Schritt 3 Kern fertig.
 - [[Karten-Plan]] bestätigt: 24 Spieler, US-Stadt, 24 Grundstücke, 5 Viertel, 3 Raubziele, Respawn im Krankenhaus, Jobs Regale und Lieferfahrer.
+- Stadt-Blockout gebaut: graue Stadt nach dem Karten-Plan, 3 Raubziele (Supermarkt, Kiosk, Tankstelle), Wache, Gefängnis, Hehler, 24 Grundstücke. Test-Gelände verschoben.
 
 ## 2026-12-09
 - Mechanik-Blatt [[Karma und Fahndung]] bestätigt. Neu u. a.: Taschendiebstahl ab Stufe 0 (−10), Fahndung nur für Polizisten sichtbar (ab 3 Sternen für alle), Tod durch andere löscht Fahndung, Täter eines Gesuchten wird selbst gesucht, Test-Befehl für Karma im Spieltest.
