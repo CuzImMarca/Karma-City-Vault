@@ -10,50 +10,50 @@ tags:
 
 # Haus mit 3 Upgrades (Phase 1)
 
-**Status:** Vorschlag
+**Status:** Vorschlag (nur noch eine offene Frage: Spawnpunkt)
 Gebaut wird nur „Bestätigt“. Offene Fragen → bleibt „Vorschlag“ (Regeln G1, G2 in CLAUDE.md).
 
 ## Ziel
-Der Spieler hat einen eigenen Ort in der Stadt, auf den er Geld aus Jobs und Raub ausgibt. In Phase 1 soll vor allem der Ablauf aus dem [[Spielkonzept]] funktionieren: Claim → Basishaus spawnt → Upgrades docken an. Gespeichert wird nur die Upgrade-Liste, nie das Modell.
+Der Spieler hat einen eigenen Ort in der Stadt, auf den er Geld aus Jobs und Raub ausgibt. Die 24 Häuser stehen immer auf der Karte (Basishaus). Beim Claim werden nur die Upgrades des Spielers an das Haus gebaut. Gespeichert wird nur die Upgrade-Liste, nie das Modell.
 
 ## Ablauf
-Zustände je Grundstück: frei → belegt → frei.
-1. Am Schild eines freien Grundstücks (Wohnviertel, 24 Stück) „Grundstück beziehen“ halten. Kostet nichts.
-2. Server baut das Basishaus (grau) und danach jedes gekaufte Upgrade an seinem Andockpunkt.
+Zustände je Haus: frei → belegt → frei.
+1. Am Schild eines freien Hauses (Wohnviertel, 24 Stück, stehen immer da) „Haus beziehen“ halten. Kostet nichts.
+2. Server baut jedes gekaufte Upgrade des Spielers an seinem Andockpunkt ans Haus.
 3. Im Haus steht ein Upgrade-Schild: Liste der 3 Upgrades mit Preis, Kauf per Knopf. Nur der Besitzer kann kaufen.
 4. Gekauftes Upgrade erscheint sofort am Haus.
-5. Pro Spieler höchstens 1 Grundstück. „Grundstück abgeben“ am Schild ist möglich; die Upgrades bleiben dem Spieler (gehören zum Spieler, nicht zum Grundstück).
+5. Pro Spieler höchstens 1 Haus. „Haus abgeben“ am Schild ist möglich, danach 5 Min Wartezeit bis zum nächsten Claim. Die Upgrades gehören dem Spieler, nicht dem Haus: Sie verschwinden vom alten Haus und erscheinen beim nächsten Claim am neuen.
 
-**Vorschlag für die 3 Upgrades** (nur solche, die schon mit vorhandenen Systemen funktionieren):
+**Die 3 Upgrades:**
 
 | Upgrade | Wirkung | Voraussetzung |
 |---|---|---|
-| Spawnpunkt | Nach dem Tod zu Hause starten statt im Krankenhaus/Park | – |
+| Spawnpunkt | Offen, siehe Fragen (Respawn nach dem Tod ist immer im Krankenhaus) | – |
 | Büro | Passives Bargeld alle paar Minuten, solange man online ist | Karma-Stufe ab +1 |
 | Zweite Etage | Nur Optik in Phase 1, später Platz für weitere Upgrades | – |
 
 Nicht in Phase 1, weil das System dahinter fehlt: Safe und Lager (kein Inventar), Garage (keine Fahrzeuge), Verteidigung (kein Hauseinbruch), illegale Räume (kein Schwarzgeld).
 
 ## Abbruch
-- Tod, Festnahme, Haft: Grundstück bleibt belegt. Spawnpunkt gilt nicht nach Haft (Entlassung wie bisher vor dem Gefängnis).
-- Gesucht (Sterne): Kein Spawn zu Hause, solange man Sterne hat (sonst ist das Haus ein sicherer Fluchtpunkt).
+- Tod, Festnahme, Haft: Haus bleibt belegt. Respawn nach dem Tod immer im Krankenhaus, auch mit Haus. Entlassung aus der Haft wie bisher vor dem Gefängnis.
 - Büro-Einkommen pausiert, solange man in Haft ist.
 
 ## Spieler verlässt das Spiel
-- Haus wird abgebaut, Grundstück wird frei.
-- Upgrades gehören dem Spieler. Bis Schritt 9 (Speichern) sind sie nach dem Verlassen weg; danach werden sie gespeichert und beim nächsten Claim neu gebaut.
+- Upgrades werden vom Haus entfernt, das Basishaus bleibt stehen und ist wieder frei.
+- Bis Schritt 9 (Speichern) sind die Upgrades nach dem Verlassen weg; danach werden sie gespeichert und beim nächsten Claim neu gebaut.
 
 ## Gleichzeitig
-- Zwei Spieler am selben freien Grundstück: Wer zuerst beim Server ankommt, bekommt es; der andere bekommt eine Meldung „Grundstück schon vergeben“.
-- 24 Spieler, 24 Grundstücke: Jeder findet immer eins.
+- Zwei Spieler am selben freien Haus: Wer zuerst beim Server ankommt, bekommt es; der andere bekommt eine Meldung „Haus schon vergeben“.
+- 24 Spieler, 24 Häuser: Jeder findet immer eins.
 - Andere Spieler können in Phase 1 das Haus betreten (keine Türen mit Schloss).
 
 ## Zahlen
-Vorschlag, Werte später in `HouseConfig`. Vergleich: Regale-Schicht ca. 120 $ in 2 Min, Ladenraub 200–400 $.
+Startwerte, Feinschliff später beim Balancing. Werte in `HouseConfig`. Vergleich: Regale-Schicht ca. 120 $ in 2 Min, Ladenraub 200–400 $.
 
-| Wert | Vorschlag |
+| Wert | Startwert |
 |---|---|
-| Grundstück beziehen | 0 $ |
+| Haus beziehen | 0 $ |
+| Wartezeit nach Abgeben | 5 Min |
 | Spawnpunkt | 500 $ |
 | Zweite Etage | 1.500 $ |
 | Büro | 3.000 $ |
@@ -62,16 +62,22 @@ Vorschlag, Werte später in `HouseConfig`. Vergleich: Regale-Schicht ca. 120 $ i
 
 ## Betroffene Systeme
 - Neu: HouseService (Server), HouseController (Client), HouseConfig
-- Nutzt: MoneyService (Kauf, Büro-Lohn), KarmaService (Stufe fürs Büro), WantedService (Sterne beim Spawn), ArrestService (Haft), NotificationService (Meldungen)
-- Später: Speichern (Schritt 9), Respawn im Krankenhaus
+- Nutzt: MoneyService (Kauf, Büro-Lohn), KarmaService (Stufe fürs Büro), ArrestService (Haft), NotificationService (Meldungen)
+- Vorher: Respawn im Krankenhaus bauen
+- Später: Speichern (Schritt 9)
+- Karte: 24 Basishäuser im Wohnviertel (nur im Place, über Layout und Bau-Skript)
 
 ## Optik
 - Graues Blockout wie die Stadt. Haus vorne am Gehweg, Hof dahinter (siehe [[Idea Inbox]]).
-- Grundstücksschild zeigt „Frei“ oder den Namen des Besitzers.
+- Schild am Haus zeigt „Frei“ oder den Namen des Besitzers.
 
 ## Offene Fragen
-- Sind die 3 Upgrades so richtig (Spawnpunkt, Büro, Zweite Etage)?
-- Passen die Preise und das Büro-Einkommen?
-- Kein Spawn zu Hause mit Sternen: einverstanden?
-- Darf man das Grundstück wechseln (abgeben und ein anderes beziehen)? Vorschlag: ja, mit 5 Min Wartezeit.
-- Respawn im Krankenhaus vorher bauen? Vorschlag: ja, zuerst, weil der Spawnpunkt davon abhängt.
+- Spawnpunkt: Respawn ist immer im Krankenhaus. Was soll das Upgrade dann tun? Vorschlag A: Beim Betreten des Spiels zu Hause starten (nur sinnvoll ab Schritt 9, vorher hat man beim Betreten noch kein Haus). Vorschlag B: Spawnpunkt streichen und durch ein anderes Upgrade ersetzen.
+
+## Entschieden (2026-12-10)
+- Upgrades Büro und Zweite Etage; Spawnpunkt noch offen.
+- Preise und Büro-Einkommen als Startwerte, Balancing später.
+- Respawn nach dem Tod immer im Krankenhaus, auch mit Haus.
+- Haus wechseln erlaubt, 5 Min Wartezeit.
+- Respawn im Krankenhaus wird vor dem Haus gebaut.
+- Häuser stehen immer auf der Karte, beim Claim werden nur die Upgrades des Spielers geladen.
