@@ -19,7 +19,7 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 ## Größe und Straßen
 - Stadt ca. 1460 × 1550 Studs, quer durch zu Fuß ca. 95 s (16 Studs/s). Downtown 3 × 3 Blöcke mit Park in der Mitte.
 - Überall 1 Spur je Richtung.
-- Hauptstraßen 36 Studs, Stadtstraßen 32, Wohnstraßen 40 mit Grünstreifen in der Mitte, Hood-Straßen 52 mit Parkstreifen am Rand.
+- Hauptstraßen 54 Studs, Stadtstraßen 48, Wohnstraßen 55 mit Grünstreifen (10) in der Mitte, Hood-Straßen 68 mit Parkstreifen (je 10) am Rand (2026-12-10 um 50 % verbreitert).
 - Bürgersteige überall 12 Studs je Seite.
 - Wege und Abstände dürfen sich nach dem Spielertest noch ändern (Roadmap Schritt 10).
 
