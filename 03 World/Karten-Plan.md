@@ -11,31 +11,37 @@ tags:
 # Karten-Plan (2D)
 
 **Status:** Bestätigt (2026-12-10)
-Grundlage (entschieden 2026-12-10): 24 Spieler pro Server, US-Stadt heute, 24 Grundstücke, Straßen schon autotauglich. Vergrößert am 2026-12-10 (1,5-fach, Downtown doppelt, Park in der Mitte). x und z im Bild = Roblox-Koordinaten.
+Grundlage: 24 Spieler pro Server, US-Stadt heute, 24 Grundstücke. Überarbeitet am 2026-12-10: breitere Straßen und Bürgersteige, Westside und Eastside als Hoods.
+Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Studio werden daraus erzeugt. x und z im Bild = Roblox-Koordinaten.
 
 ![[Karten-Plan.svg]]
 
-## Größe
-- Stadt ca. 1800 × 1800 Studs. Quer durch zu Fuß ca. 110 s (16 Studs/s).
-- Hauptstraßen 40 Studs breit (2 Spuren), Downtown- und Wohnstraßen 30.
-- Downtown: Straßenraster mit ca. 27 Deko-Hochhäusern (30–120 Studs hoch, ohne Funktion). Stadtpark 200 × 200 in der Mitte mit Brunnen, Bäumen und Basketballplatz.
+## Größe und Straßen
+- Stadt ca. 2000 × 2000 Studs, quer durch zu Fuß ca. 130 s (16 Studs/s).
+- Überall 1 Spur je Richtung.
+- Hauptstraßen 36 Studs, Stadtstraßen 32, Wohnstraßen 40 mit Grünstreifen in der Mitte, Hood-Straßen 52 mit Parkstreifen am Rand.
+- Bürgersteige überall 12 Studs je Seite.
 - Wege und Abstände dürfen sich nach dem Spielertest noch ändern (Roadmap Schritt 10).
 
 ## Viertel
 | Viertel | Wofür | Warum dort |
 |---|---|---|
-| Downtown (Mitte) | Park mit Spawn, Polizei, Krankenhaus, Supermarkt, Juwelier, Hochhäuser | Polizei nah an der Mitte erreicht die Raubziele in ca. 30–50 s zu Fuß (mit Autos ab Phase 2 schneller) |
-| Southside (Hood, Süden) | Kiosk, Hehler, Waschsalon, Revier | Illegale Seite gebündelt, weit weg von der Wache |
-| Wohnviertel (Norden) | 24 Grundstücke | Ruhige Ecke, abseits der Raub-Wege |
-| Industrie und Hafen (Osten) | Jobs, Lager, Schmuggel | Lange Wege für Lieferungen und Schmuggel, gut mit Auto |
+| Downtown (Mitte) | Stadtpark mit Spawn, Polizei, Gefängnis, Krankenhaus, Supermarkt, Juwelier, Hochhäuser | Zentrum, Polizei nah an der Mitte |
+| Wohnviertel (Norden) | 24 Grundstücke | Ruhige Ecke, Geschäfte als Puffer zu den Hoods |
+| Westside (Hood, Nordwesten) | Wohnblöcke | Hood westlich vom Highway |
+| Eastside (Hood, Nordosten) | Wohnblöcke | Hood am Wasser |
+| Geschäfte (West und Ost) | Deko-Läden | Puffer zwischen Hood und Wohnviertel |
+| Southside (Hood, Süden) | Kiosk, Hehler, Waschsalon, Revier | Illegale Seite, weit weg von der Wache |
 | Highway West | Tankstelle, Diner, Autohaus | Stadtrand, Durchgangsverkehr |
+| Gewerbe West | Deko-Gewerbe | Füllt den Streifen zwischen Highway und Downtown |
+| Industrie und Hafen (Osten) | Lieferdepot, Werkstatt, Lager, Pier | Lange Wege für Lieferungen und Schmuggel |
 
 ## Orte
 | Nr. | Ort | Wofür | Phase |
 |---|---|---|---|
 | 1 | Spawn im Stadtpark | Neue Spieler starten hier | 1 |
 | 2 | Polizeiwache | Dienst antreten | 1 |
-| 3 | Gefängnis | Haft, direkt nördlich der Wache | 1 |
+| 3 | Gefängnis | Haft, nördlich der Wache | 1 |
 | 4 | Krankenhaus | Respawn, später Ärzte | 1 (Respawn) |
 | 5 | Supermarkt 24/7 | Ladenraub, Job „Regale einräumen“ | 1 |
 | 6 | Juwelier | Juwelier-Raub | 2 |
@@ -53,13 +59,16 @@ Grundlage (entschieden 2026-12-10): 24 Spieler pro Server, US-Stadt heute, 24 Gr
 | 18 | Hinterhof (Southside) | Crew-Revierpunkt | 3 |
 
 ## Abstände (zu Fuß)
-- Wache → Supermarkt ca. 36 s, → Kiosk ca. 48 s, → Tankstelle ca. 31 s
-- Raubziele → Hehler 42–56 s (Hehler bewusst weit weg, siehe [[Ladenraub]])
-- Spawn → Wache ca. 26 s
+- Wache → Supermarkt ca. 40 s, → Tankstelle ca. 42 s, → Kiosk ca. 54 s
+- Raubziele → Hehler 48–71 s (Hehler bewusst weit weg, siehe [[Ladenraub]])
+- Spawn → Wache ca. 25 s
+- In Phase 1 ohne Autos sind die Wege lang. Beim Spielertest prüfen.
 
 ## Entschieden (2026-12-10)
 - Jobs in Phase 1: Regale einräumen (Supermarkt, ab 0) und Lieferfahrer (Depot, ab +1, in Phase 1 zu Fuß).
 - Respawn nach dem Tod im Krankenhaus (Gebühr kommt mit dem Geld-System).
+- 3 Hoods (Southside, Westside, Eastside), passend zu Crew-Revieren in Phase 3. Hehler vorerst nur in Southside.
+- Grünstreifen nur auf den Wohnstraßen.
 
 ## Offene Fragen
 - Keine.

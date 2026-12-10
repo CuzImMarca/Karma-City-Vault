@@ -17,6 +17,7 @@ tags:
 - [[Karten-Plan]] bestätigt: 24 Spieler, US-Stadt, 24 Grundstücke, 5 Viertel, 3 Raubziele, Respawn im Krankenhaus, Jobs Regale und Lieferfahrer.
 - Stadt-Blockout gebaut: graue Stadt nach dem Karten-Plan, 3 Raubziele (Supermarkt, Kiosk, Tankstelle), Wache, Gefängnis, Hehler, 24 Grundstücke. Test-Gelände verschoben.
 - Stadt vergrößert (1800 × 1800, Downtown doppelt mit ca. 27 Deko-Hochhäusern, Stadtpark mit Brunnen und Basketballplatz in der Mitte, Spawn im Park). Altes Test-Gelände gelöscht.
+- Stadt überarbeitet (ca. 2000 × 2000): 1 Spur je Richtung, Bürgersteige 12 Studs, Grünstreifen nur im Wohnviertel, Parkstreifen in den Hoods, neue Hoods Westside und Eastside mit Geschäften als Puffer. Stadt wird aus `docs/map/layout.json` gebaut.
 
 ## 2026-12-09
 - Mechanik-Blatt [[Karma und Fahndung]] bestätigt. Neu u. a.: Taschendiebstahl ab Stufe 0 (−10), Fahndung nur für Polizisten sichtbar (ab 3 Sternen für alle), Tod durch andere löscht Fahndung, Täter eines Gesuchten wird selbst gesucht, Test-Befehl für Karma im Spieltest.
