@@ -21,9 +21,9 @@ tags:
   - [x] Festnahme, Gefängnis
 - [x] Phase 1, Schritt 4: Karten-Plan in 2D ([[Karten-Plan]])
 - [x] Phase 1, Schritt 5: Stadt-Blockout (graue 3D-Skizze nach dem Karten-Plan)
-- [ ] Respawn im Krankenhaus bauen (entschieden 2026-12-10, noch Spawn am Bus-Platz)
+- [ ] Respawn im Krankenhaus bauen (entschieden 2026-12-10, noch Spawn im Stadtpark)
 - [x] Altes Test-Gelände gelöscht (2026-12-10)
-- [ ] Phase 1, Schritt 6: 2 zivile Jobs (Regale einräumen, Lieferfahrer)
+- [x] Phase 1, Schritt 6: 2 zivile Jobs (Regale einräumen, Lieferfahrer), [[Zivile Jobs]], Bargeld (2026-12-10)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen
