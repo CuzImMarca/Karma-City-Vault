@@ -2,7 +2,7 @@
 type: feature
 project: Karma-City
 status: vorschlag
-updated: 2026-12-10
+updated: 2026-12-11
 tags:
   - karma-city
   - feature
@@ -10,7 +10,7 @@ tags:
 
 # Haus mit 3 Upgrades (Phase 1)
 
-**Status:** Vorschlag (nur noch eine offene Frage: Spawnpunkt)
+**Status:** Vorschlag (offen: drittes Upgrade)
 Gebaut wird nur „Bestätigt“. Offene Fragen → bleibt „Vorschlag“ (Regeln G1, G2 in CLAUDE.md).
 
 ## Ziel
@@ -24,11 +24,10 @@ Zustände je Haus: frei → belegt → frei.
 4. Gekauftes Upgrade erscheint sofort am Haus.
 5. Pro Spieler höchstens 1 Haus. „Haus abgeben“ am Schild ist möglich, danach 5 Min Wartezeit bis zum nächsten Claim. Die Upgrades gehören dem Spieler, nicht dem Haus: Sie verschwinden vom alten Haus und erscheinen beim nächsten Claim am neuen.
 
-**Die 3 Upgrades:**
+**Die Upgrades:**
 
 | Upgrade | Wirkung | Voraussetzung |
 |---|---|---|
-| Spawnpunkt | Offen, siehe Fragen (Respawn nach dem Tod ist immer im Krankenhaus) | – |
 | Büro | Passives Bargeld alle paar Minuten, solange man online ist | Karma-Stufe ab +1 |
 | Zweite Etage | Nur Optik in Phase 1, später Platz für weitere Upgrades | – |
 
@@ -54,7 +53,6 @@ Startwerte, Feinschliff später beim Balancing. Werte in `HouseConfig`. Vergleic
 |---|---|
 | Haus beziehen | 0 $ |
 | Wartezeit nach Abgeben | 5 Min |
-| Spawnpunkt | 500 $ |
 | Zweite Etage | 1.500 $ |
 | Büro | 3.000 $ |
 | Büro-Einkommen | 50 $ alle 5 Min |
@@ -72,10 +70,10 @@ Startwerte, Feinschliff später beim Balancing. Werte in `HouseConfig`. Vergleic
 - Schild am Haus zeigt „Frei“ oder den Namen des Besitzers.
 
 ## Offene Fragen
-- Spawnpunkt: Respawn ist immer im Krankenhaus. Was soll das Upgrade dann tun? Vorschlag A: Beim Betreten des Spiels zu Hause starten (nur sinnvoll ab Schritt 9, vorher hat man beim Betreten noch kein Haus). Vorschlag B: Spawnpunkt streichen und durch ein anderes Upgrade ersetzen.
+- Drittes Upgrade: Roadmap sagt 3 Upgrades, nach Streichen des Spawnpunkts sind es 2. Ersatz oder mit 2 bauen?
 
 ## Entschieden (2026-12-10)
-- Upgrades Büro und Zweite Etage; Spawnpunkt noch offen.
+- Upgrades Büro und Zweite Etage. Spawnpunkt gestrichen (2026-12-11), Garten und Zaun als Idee für später ([[Idea Inbox]]).
 - Preise und Büro-Einkommen als Startwerte, Balancing später.
 - Respawn nach dem Tod immer im Krankenhaus, auch mit Haus.
 - Haus wechseln erlaubt, 5 Min Wartezeit.
