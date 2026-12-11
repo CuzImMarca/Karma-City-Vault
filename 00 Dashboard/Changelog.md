@@ -9,6 +9,7 @@ tags:
 
 ## 2026-12-11
 - Mechanik-Blatt [[NPC-Polizei]] bestätigt und gebaut: NPCs jagen Gesuchte, wenn weniger als 1 Spieler-Polizist je angefangene 5 Spieler im Dienst ist (ab 5 Sternen immer). 1–3 NPCs nach Sternen, höchstens 8, erscheinen 80–100 Studs hinter dem Gesuchten, Taser und Handschellen wie Spieler-Polizei, Aufgeben auch bei NPCs, NPCs zählen beim Sterne-Abbau als Polizei.
+- NPC-Polizei warnt vor dem ersten Taser („Stehen bleiben!“, 3 s), damit man noch aufgeben kann.
 - Mechanik-Blatt [[Haus]] bestätigt: Häuser stehen fest auf der Karte, Claim lädt nur die Upgrades, 2 Upgrades in Phase 1 (Büro, Zweite Etage), Spawnpunkt gestrichen. Idee: Upgrade Garten und Zaun.
 - Respawn nach dem Tod im Krankenhaus gebaut (SpawnService), erster Start weiter im Stadtpark, Polizisten weiter an der Wache.
 - Haus gebaut: 24 graue Basishäuser im Wohnviertel, Schild am Gehweg (beziehen, abgeben, 5 Min Wartezeit), Upgrade-Tafel innen (E: Zweite Etage 1.500 $, F: Büro 3.000 $ ab +1), Büro zahlt 50 $ alle 5 Min. Test-Befehl `/geld <Betrag>`.

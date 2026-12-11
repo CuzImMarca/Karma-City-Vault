@@ -30,7 +30,7 @@ Zustände eines NPC-Polizisten: **Anrücken → Verfolgen → Festnehmen → Abz
 1. **Anrücken:** Wird ein Spieler gesucht und die Regel oben greift, erscheinen NPCs zu Fuß 80–100 Studs hinter ihm auf der Straße, außer Sichtweite. **(Entschieden 2026-12-11)**
    - Anzahl nach Sternen: 1–2 Sterne → 1 NPC, 3–4 → 2, 5 → 3. **(Entschieden 2026-12-11)**
 2. **Verfolgen:** Laufen dem Gesuchten nach (Wegfindung um Häuser herum), etwas langsamer als Spieler (14 statt 16), damit man entkommen kann. **(Entschieden 2026-12-11)**
-3. **Taser:** In 30 Studs und mit freier Sicht schießt der NPC, Betäubung 5 s, Nachladen 4 s (wie bei Spielern). **(Entschieden 2026-12-11, Werte wie Festnahme-Blatt)**
+3. **Taser:** In 30 Studs und mit freier Sicht schießt der NPC, Betäubung 5 s, Nachladen 4 s (wie bei Spielern). **(Entschieden 2026-12-11, Werte wie Festnahme-Blatt)** Vorher warnt er einmal mit „Polizei: Stehen bleiben!“ und schießt erst 3 s später, damit man aufgeben oder wegrennen kann. **(Entschieden 2026-12-11, nach Test)**
 4. **Festnehmen:** Betäubter in 6 Studs → Handschellen → Haft wie gewohnt (1 Min pro Stern, Beute weg). **(Entschieden 2026-12-11)**
 5. **Abziehen:** NPC verschwindet, wenn der Gesuchte keine Sterne mehr hat, festgenommen ist, stirbt oder das Spiel verlässt. Auch wenn er 60 s keinen Sichtkontakt hatte. **(Entschieden 2026-12-11)**
 
@@ -61,6 +61,7 @@ Startwerte, Feinschliff beim Spielertest. Werte in `NpcPoliceConfig`.
 | Abstand beim Erscheinen | 80–100 Studs |
 | Lauftempo | 14 (Spieler 16) |
 | Taser | 30 Studs, 5 s Betäubung, 4 s Nachladen |
+| Warnung vor dem ersten Taser | 3 s |
 | Handschellen | 6 Studs |
 | Abzug ohne Sichtkontakt | 60 s |
 | Neue NPCs nach Tod | 20 s |
