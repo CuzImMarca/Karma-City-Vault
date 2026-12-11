@@ -25,6 +25,7 @@ tags:
 - [x] Altes Test-Gelände gelöscht (2026-12-10)
 - [x] Phase 1, Schritt 6: 2 zivile Jobs (Regale einräumen, Lieferfahrer), [[Zivile Jobs]], Bargeld (2026-12-10)
 - [x] Phase 1, Schritt 7: Haus mit Upgrades (Büro, Zweite Etage), [[Haus]], 24 Häuser im Wohnviertel (2026-12-11, Mehrspieler-Test durch dich offen)
+- [x] Phase 1, Schritt 8: NPC-Polizei als Ersatz, [[NPC-Polizei]] (2026-12-11, Spielgefühl durch dich offen)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen
