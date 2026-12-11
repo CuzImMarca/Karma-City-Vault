@@ -83,4 +83,4 @@ Startwerte, Feinschliff später beim Balancing. Werte in `HouseConfig`. Vergleic
 ## Umsetzung (2026-12-11)
 - Code: HouseService, HouseConfig; Basishäuser aus `docs/map/build-city.luau` (Tag `House`, Schild `HouseSign`, Tafel `HouseUpgradeBoard`, Andockpunkte `Dock_<UpgradeId>`).
 - Kauf an der Tafel mit eigener Taste je Upgrade: E = Zweite Etage, F = Büro (zwei Knöpfe mit derselben Taste würden sich gegenseitig verdecken).
-- Beim Bau festgelegt, bitte bestätigen: Büro zahlt nur, solange man ein Haus bezogen hat. Sinkt das Karma nach dem Kauf unter +1, zahlt das Büro weiter.
+- Bestätigt (2026-12-11): Büro zahlt nur, solange man ein Haus bezogen hat. Sinkt das Karma nach dem Kauf unter +1, zahlt das Büro weiter.
