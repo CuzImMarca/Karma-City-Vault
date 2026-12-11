@@ -1,7 +1,7 @@
 ---
 type: dashboard
 project: Karma-City
-updated: 2026-12-10
+updated: 2026-12-11
 tags:
   - karma-city
   - roadmap
@@ -20,7 +20,7 @@ Reihenfolge (2026-12-08): erst den Kern auf einem kleinen Test-Gelände testen, 
 4. [x] Karten-Plan in 2D (Viertel, Straßen, wichtige Orte, Wege dazwischen, Begründung pro Platz), braucht vorher Servergröße. Wege und Abstände so planen, dass sie nach dem Spielertest (Schritt 10) noch angepasst werden können (2026-12-10).
 5. [x] Stadt-Blockout (graue 3D-Skizze nach dem Karten-Plan)
 6. [x] 2 zivile Jobs ([[Zivile Jobs]], mit Bargeld)
-7. [ ] Haus mit 3 Upgrades
+7. [x] Haus mit Upgrades ([[Haus]], in Phase 1: Büro und Zweite Etage)
 8. [ ] NPC-Polizei als Ersatz
 9. [ ] Spielstand speichern (DataStore hinter dem Daten-System)
 10. [ ] Test mit echten Spielern: Macht der Raub Spaß? (ans Ende verschoben 2026-12-10, Zettel: [[Spielertest 1]])

@@ -7,6 +7,11 @@ tags:
 
 # Changelog
 
+## 2026-12-11
+- Mechanik-Blatt [[Haus]] bestätigt: Häuser stehen fest auf der Karte, Claim lädt nur die Upgrades, 2 Upgrades in Phase 1 (Büro, Zweite Etage), Spawnpunkt gestrichen. Idee: Upgrade Garten und Zaun.
+- Respawn nach dem Tod im Krankenhaus gebaut (SpawnService), erster Start weiter im Stadtpark, Polizisten weiter an der Wache.
+- Haus gebaut: 24 graue Basishäuser im Wohnviertel, Schild am Gehweg (beziehen, abgeben, 5 Min Wartezeit), Upgrade-Tafel innen (E: Zweite Etage 1.500 $, F: Büro 3.000 $ ab +1), Büro zahlt 50 $ alle 5 Min. Test-Befehl `/geld <Betrag>`.
+
 ## 2026-12-10
 - Polizei gebaut: Teams Bürger/Polizei, Dienst-Knopf in der Wache (ab +2, ohne Fahndung, 30 Min Sperre bei Karma-Absturz), Respawn in der Wache, Raub-Alarm mit Marker, Sterne über dem Kopf (Polizisten immer, alle ab 3, Polizei ab 3 durch Wände).
 - Meldungen unten rechts (grün/rot/grau) für Dienst antreten, beenden, abgelehnt mit Grund und Dienst verloren. Regel B2 ergänzt: normale Spielregeln bekommen eine Meldung, nur Cheat-Anfragen bleiben still.

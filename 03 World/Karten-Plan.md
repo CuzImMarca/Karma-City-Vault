@@ -27,7 +27,7 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 | Viertel | Wofür | Warum dort |
 |---|---|---|
 | Downtown (Mitte) | Stadtpark mit Spawn, Polizei, Gefängnis, Krankenhaus, Supermarkt, Juwelier, Hochhäuser | Zentrum, Polizei nah an der Mitte |
-| Wohnviertel (Norden) | 24 Grundstücke | Ruhige Ecke, Geschäfte als Puffer zu den Hoods |
+| Wohnviertel (Norden) | 24 Grundstücke mit festen Basishäusern ([[Haus]]) | Ruhige Ecke, Geschäfte als Puffer zu den Hoods |
 | Westside (Hood, Nordwesten) | Wohnblöcke | Hood westlich vom Highway |
 | Eastside (Hood, Nordosten) | Wohnblöcke | Hood am Wasser |
 | Geschäfte (West und Ost) | Deko-Läden | Puffer zwischen Hood und Wohnviertel |
@@ -66,7 +66,7 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 
 ## Entschieden (2026-12-10)
 - Jobs in Phase 1: Regale einräumen (Supermarkt, ab 0) und Lieferfahrer (Depot, ab +1, in Phase 1 zu Fuß).
-- Respawn nach dem Tod im Krankenhaus (Gebühr kommt mit dem Geld-System).
+- Respawn nach dem Tod im Krankenhaus (gebaut 2026-12-11, Gebühr kommt mit dem Geld-System).
 - 3 Hoods (Southside, Westside, Eastside), passend zu Crew-Revieren in Phase 3. Hehler vorerst nur in Southside.
 - Grünstreifen nur auf den Wohnstraßen.
 

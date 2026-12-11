@@ -1,16 +1,16 @@
 ---
 type: feature
 project: Karma-City
-status: vorschlag
+status: bestätigt
 updated: 2026-12-11
 tags:
   - karma-city
   - feature
 ---
 
-# Haus mit 3 Upgrades (Phase 1)
+# Haus mit Upgrades (Phase 1)
 
-**Status:** Vorschlag (offen: drittes Upgrade)
+**Status:** Bestätigt (2026-12-11)
 Gebaut wird nur „Bestätigt“. Offene Fragen → bleibt „Vorschlag“ (Regeln G1, G2 in CLAUDE.md).
 
 ## Ziel
@@ -70,12 +70,17 @@ Startwerte, Feinschliff später beim Balancing. Werte in `HouseConfig`. Vergleic
 - Schild am Haus zeigt „Frei“ oder den Namen des Besitzers.
 
 ## Offene Fragen
-- Drittes Upgrade: Roadmap sagt 3 Upgrades, nach Streichen des Spawnpunkts sind es 2. Ersatz oder mit 2 bauen?
+- Keine.
 
 ## Entschieden (2026-12-10)
-- Upgrades Büro und Zweite Etage. Spawnpunkt gestrichen (2026-12-11), Garten und Zaun als Idee für später ([[Idea Inbox]]).
+- Upgrades Büro und Zweite Etage. Spawnpunkt gestrichen (2026-12-11), Garten und Zaun als Idee für später ([[Idea Inbox]]). Phase 1 mit 2 Upgrades (2026-12-11), weitere kommen mit Inventar, Fahrzeugen und Einbruch.
 - Preise und Büro-Einkommen als Startwerte, Balancing später.
 - Respawn nach dem Tod immer im Krankenhaus, auch mit Haus.
 - Haus wechseln erlaubt, 5 Min Wartezeit.
 - Respawn im Krankenhaus wird vor dem Haus gebaut.
 - Häuser stehen immer auf der Karte, beim Claim werden nur die Upgrades des Spielers geladen.
+
+## Umsetzung (2026-12-11)
+- Code: HouseService, HouseConfig; Basishäuser aus `docs/map/build-city.luau` (Tag `House`, Schild `HouseSign`, Tafel `HouseUpgradeBoard`, Andockpunkte `Dock_<UpgradeId>`).
+- Kauf an der Tafel mit eigener Taste je Upgrade: E = Zweite Etage, F = Büro (zwei Knöpfe mit derselben Taste würden sich gegenseitig verdecken).
+- Beim Bau festgelegt, bitte bestätigen: Büro zahlt nur, solange man ein Haus bezogen hat. Sinkt das Karma nach dem Kauf unter +1, zahlt das Büro weiter.

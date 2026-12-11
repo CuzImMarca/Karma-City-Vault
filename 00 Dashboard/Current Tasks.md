@@ -1,7 +1,7 @@
 ---
 type: dashboard
 project: Karma-City
-updated: 2026-12-10
+updated: 2026-12-11
 tags:
   - karma-city
 ---
@@ -21,9 +21,10 @@ tags:
   - [x] Festnahme, Gefängnis
 - [x] Phase 1, Schritt 4: Karten-Plan in 2D ([[Karten-Plan]])
 - [x] Phase 1, Schritt 5: Stadt-Blockout (graue 3D-Skizze nach dem Karten-Plan)
-- [ ] Respawn im Krankenhaus bauen (entschieden 2026-12-10, noch Spawn im Stadtpark)
+- [x] Respawn im Krankenhaus gebaut (2026-12-11; erster Start weiter im Stadtpark)
 - [x] Altes Test-Gelände gelöscht (2026-12-10)
 - [x] Phase 1, Schritt 6: 2 zivile Jobs (Regale einräumen, Lieferfahrer), [[Zivile Jobs]], Bargeld (2026-12-10)
+- [x] Phase 1, Schritt 7: Haus mit Upgrades (Büro, Zweite Etage), [[Haus]], 24 Häuser im Wohnviertel (2026-12-11, Mehrspieler-Test durch dich offen)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen
