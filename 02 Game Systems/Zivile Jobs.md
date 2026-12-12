@@ -40,7 +40,7 @@ Legaler, sicherer Weg zu Bargeld und etwas Karma. Gegenstück zum [[Ladenraub]]:
 - Polizist im Dienst: kein ziviler Job gleichzeitig.
 
 ## Spieler verlässt das Spiel
-- Schicht weg, nichts wird nachgezahlt. Bargeld bleibt im Speicher nur bis Schritt 9 (Speichern).
+- Schicht weg, nichts wird nachgezahlt. Bargeld wird gespeichert (seit 2026-12-12).
 
 ## Gleichzeitig
 - Jeder hat seine eigene Schicht und eigene Ziele. Mehrere Spieler können gleichzeitig denselben Job machen.

@@ -39,7 +39,7 @@ Nicht in Phase 1, weil das System dahinter fehlt: Safe und Lager (kein Inventar)
 
 ## Spieler verlässt das Spiel
 - Upgrades werden vom Haus entfernt, das Basishaus bleibt stehen und ist wieder frei.
-- Bis Schritt 9 (Speichern) sind die Upgrades nach dem Verlassen weg; danach werden sie gespeichert und beim nächsten Claim neu gebaut.
+- Gekaufte Upgrades werden gespeichert und beim nächsten Claim neu gebaut (gebaut 2026-12-12). Haus und Wartezeit werden nicht gespeichert.
 
 ## Gleichzeitig
 - Zwei Spieler am selben freien Haus: Wer zuerst beim Server ankommt, bekommt es; der andere bekommt eine Meldung „Haus schon vergeben“.
@@ -62,7 +62,7 @@ Startwerte, Feinschliff später beim Balancing. Werte in `HouseConfig`. Vergleic
 - Neu: HouseService (Server), HouseController (Client), HouseConfig
 - Nutzt: MoneyService (Kauf, Büro-Lohn), KarmaService (Stufe fürs Büro), ArrestService (Haft), NotificationService (Meldungen)
 - Vorher: Respawn im Krankenhaus bauen
-- Später: Speichern (Schritt 9)
+- Speichern der Upgrades gebaut (Schritt 9, 2026-12-12)
 - Karte: 24 Basishäuser im Wohnviertel (nur im Place, über Layout und Bau-Skript)
 
 ## Optik

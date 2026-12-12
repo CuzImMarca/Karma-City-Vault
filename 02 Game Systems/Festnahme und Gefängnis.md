@@ -43,7 +43,7 @@ Später (nicht Phase 1): Arbeit im Gefängnis für Karma, Ausbruch, Befreiung du
 - Tod in Haft: Neustart in der Zelle, Haftzeit läuft weiter. **(Entschieden)**
 
 ## Spieler verlässt das Spiel
-- Während Haft oder Betäubung: Beim nächsten Beitritt Gefängnis (wie bei Fahndung, braucht Speichern, Roadmap Schritt 10). **(Entschieden in [[Karma und Fahndung]])**
+- Während Haft oder Betäubung: Beim nächsten Beitritt Gefängnis (wie bei Fahndung; Rest-Haft wird gespeichert, gebaut 2026-12-12). **(Entschieden in [[Karma und Fahndung]])**
 
 ## Gleichzeitig
 - Zwei Polizisten nehmen dieselbe Person fest: Nur die erste Festnahme zählt, nur einer bekommt +20 Karma (Regel B4). **(Entschieden in [[Karma und Fahndung]])**

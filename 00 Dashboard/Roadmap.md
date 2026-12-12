@@ -22,7 +22,7 @@ Reihenfolge (2026-12-08): erst den Kern auf einem kleinen Test-Gelände testen, 
 6. [x] 2 zivile Jobs ([[Zivile Jobs]], mit Bargeld)
 7. [x] Haus mit Upgrades ([[Haus]], in Phase 1: Büro und Zweite Etage)
 8. [x] NPC-Polizei als Ersatz ([[NPC-Polizei]])
-9. [ ] Spielstand speichern (DataStore hinter dem Daten-System)
+9. [x] Spielstand speichern (DataStore hinter dem Daten-System)
 10. [ ] Test mit echten Spielern: Macht der Raub Spaß? (ans Ende verschoben 2026-12-10, Zettel: [[Spielertest 1]])
 
 ## Phase 2 – Rollen

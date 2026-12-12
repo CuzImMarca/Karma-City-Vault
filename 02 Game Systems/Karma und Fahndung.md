@@ -44,8 +44,8 @@ Zustände: Karma und Fahndung sind Zahlen, keine Abläufe mit Zuständen. G3 gre
 - Phase 1 hat noch keinen Am-Boden-Zustand (kommt in Phase 2).
 
 ## Spieler verlässt das Spiel
-- Karma bleibt (wird später gespeichert, Roadmap Schritt 10). **(Konzept)**
-- Wer mit Fahndung geht, startet beim nächsten Beitritt im Gefängnis (Haft nach Sternen). Braucht Speichern, wird mit Roadmap Schritt 10 gebaut. **(Entschieden 2026-12-09)**
+- Karma bleibt (wird gespeichert, gebaut 2026-12-12). **(Entschieden)**
+- Wer mit Fahndung geht, startet beim nächsten Beitritt im Gefängnis (Haft nach Sternen). Gebaut mit Roadmap Schritt 9 (2026-12-12). **(Entschieden 2026-12-09)**
 
 ## Gleichzeitig
 - Mehrere Karma-Änderungen gleichzeitig: Der Server rechnet sie nacheinander ab, keine geht verloren. **(Entschieden 2026-12-09)**

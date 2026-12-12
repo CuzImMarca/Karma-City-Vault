@@ -7,6 +7,9 @@ tags:
 
 # Changelog
 
+## 2026-12-12
+- Phase 1, Schritt 9: Spielstand wird gespeichert (DataService). Karma, Bargeld, Schwarzgeld und gekaufte Haus-Upgrades bleiben erhalten. Wer in Haft oder mit Sternen geht, sitzt beim nächsten Beitritt die Strafe ab. Speichern beim Verlassen, alle 2 Minuten und beim Herunterfahren.
+
 ## 2026-12-11
 - Mechanik-Blatt [[NPC-Polizei]] bestätigt und gebaut: NPCs jagen Gesuchte, wenn weniger als 1 Spieler-Polizist je angefangene 5 Spieler im Dienst ist (ab 5 Sternen immer). 1–3 NPCs nach Sternen, höchstens 8, erscheinen 80–100 Studs hinter dem Gesuchten, Taser und Handschellen wie Spieler-Polizei, Aufgeben auch bei NPCs, NPCs zählen beim Sterne-Abbau als Polizei.
 - NPC-Polizei warnt vor dem ersten Taser („Stehen bleiben!“, 3 s), damit man noch aufgeben kann.
