@@ -25,7 +25,7 @@ Ein Open-World-City-RPG für Roblox, in dem dein **Karma** bestimmt, welche Seit
 **Roblox-Regeln:** Keine Drogen und kein Drogenhandel, auch nicht angedeutet. Schmuggel und Hehlerei laufen mit neutraler Ware (Kisten, Elektronik, Autoteile).
 
 **Kern-Spielschleife:**
-1. Geld verdienen: legaler Job, Verbrechen oder Polizei- bzw. Arzteinsatz.
+1. Geld verdienen: legaler Job, Verbrechen oder Polizeieinsatz.
 2. Karma verschiebt sich je nach Handlung und schaltet die nächste Stufe frei.
 3. Geld sichern: Bank für sauberes Geld, Geldwäsche für Schwarzgeld, Safe im Haus für Items.
 4. Ausgeben: Waffen, Fahrzeuge, Haus-Upgrades, Ausrüstung der eigenen Seite.
@@ -47,7 +47,7 @@ Zwei getrennte Werte: **Karma** ist der dauerhafte Ruf (−1000 bis +1000, gespe
 | Stufe | Karma | Name | Schaltet frei |
 |---|---|---|---|
 | +3 | 600 bis 1000 | Held | Polizei-Kommissar, Chefarzt, Kopfgelder auf gesuchte Kriminelle, Elite-Ausrüstung |
-| +2 | 300 bis 599 | Angesehen | Polizist, Arzt |
+| +2 | 300 bis 599 | Angesehen | Polizist |
 | +1 | 100 bis 299 | Anständig | Mechaniker, Taxi, Lieferfahrer, Sanitäter-Ausbildung |
 | 0 | −99 bis 99 | Neutral | Einstiegsjobs, Taschendiebstahl (Einstieg ins Minus), Anfängerschutz |
 | −1 | −100 bis −299 | Kleinkriminell | Straßenraub, Ladenraub, Geldautomat knacken, Autoknacken, Hehler |
@@ -61,7 +61,6 @@ Je tiefer im Minus, desto mehr bringt jedes Verbrechen: Beute-Multiplikator von 
 | Handlung | Karma |
 |---|---|
 | Legale Job-Schicht abschließen | +5 |
-| Spieler wiederbeleben (Arzt) | +15 |
 | Gesuchten Spieler festnehmen | +20 |
 | Gestohlene Ware zurückbringen | +10 |
 | Ladenraub / Taschendiebstahl | −15 / −10 |
@@ -105,10 +104,7 @@ Jeder Raub löst einen Alarm aus, der bei allen Polizisten im Dienst auf Karte u
 - **NPC-Ersatz:** Unter 2 Spieler-Polizisten pro 10 Spieler rückt NPC-Polizei aus, Stärke nach Fahndungsstufe.
 
 ### Ärzte
-- Am Boden liegende Spieler wiederbeleben, der Gerettete behält sein Inventar.
-- Bezahlung pro Wiederbelebung, Trinkgeld möglich.
-- Dürfen jeden wiederbeleben, Angriff auf Ärzte im Einsatz kostet extra Karma.
-- Ränge: Arzt (+2), Chefarzt (+3) mit Krankenwagen.
+- Gestrichen (2026-12-13): zu viel Abhängigkeit von anderen Spielern. Aufhelfen kann jeder, selbst aufstehen mit Medkit, siehe [[Am-Boden-Zustand]].
 
 ## Illegale Seite: Verbrechen, Schwarzgeld und Reviere
 
@@ -145,14 +141,15 @@ Jeder Raub löst einen Alarm aus, der bei allen Polizisten im Dienst auf Karte u
 
 ## Am Boden, Festnahme, Gefängnis und Kopfgelder
 
-Niedergeschossene liegen 60 Sekunden am Boden.
+Niedergeschossene liegen 30 Sekunden am Boden. Details: [[Am-Boden-Zustand]].
 
 | Ausgang | Wer | Folge |
 |---|---|---|
-| Wiederbelebt | Arzt (oder Crew mit Verbandskasten) | Steht auf, behält alles |
+| Aufgeholfen | Jeder Spieler, oder selbst mit Medkit | Steht auf, behält alles |
 | Festgenommen | Polizist, nur bei Fahndung | Gefängnis, illegale Items und Schwarzgeld weg |
 | Erledigt | Gegner | Tot, Items und Teil des Bargelds fallen |
-| Ausgeblutet | Niemand | Respawn im Krankenhaus mit Gebühr, Items bleiben liegen |
+| Ausgeblutet | Niemand | Krankenhaus, Items und Teil des Geldes fallen (Gesuchte: Haft) |
+| Ins Krankenhaus | Liegender selbst | Sofort Krankenhaus gegen Gebühr, Items und Teil des Geldes fallen |
 
 ### Festnahme und Gefängnis
 - Festnahme am Boden, getasert oder nach Aufgabe.
@@ -205,7 +202,7 @@ Gespeichert wird nur die Upgrade-Liste, nie das Modell.
 
 | Geldart | Woher | Wofür | Beim Tod / bei Festnahme |
 |---|---|---|---|
-| Bargeld | Jobs, Polizei- und Arztlohn | Läden, Fahrzeuge, Upgrades | Teil fällt beim Tod |
+| Bargeld | Jobs, Polizeilohn | Läden, Fahrzeuge, Upgrades | Teil fällt beim Tod |
 | Bank | Eingezahltes Bargeld | Wie Bargeld | Sicher |
 | Schwarzgeld | Verbrechen | Hehler, Schwarzmarkt, Geldwäsche | Fällt beim Tod, wird beschlagnahmt |
 

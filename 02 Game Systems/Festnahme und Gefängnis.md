@@ -26,7 +26,7 @@ Zustände eines Gesuchten: **Frei → Betäubt → Festgenommen (Haft) → Frei*
    - Taser bricht einen laufenden Raub ab. **(Entschieden)**
 2. **Handschellen** (nur Polizisten im Dienst): Betäubten Gesuchten anklicken, Reichweite 6 Studs → Festnahme. **(Konzept: Handschellen / Entschieden: Ablauf)**
 3. **Festnahme:**
-   - Mitgetragene Beute wird beschlagnahmt. **(Konzept)**
+   - Mitgetragene Beute wird beschlagnahmt. **(Konzept)** Dazu das gesamte Schwarzgeld (geändert 2026-12-13, siehe [[Am-Boden-Zustand]]). **(Nutzer)**
    - Polizist bekommt +20 Karma. **(Konzept)**
    - Gefangener kommt in die Zelle. **(Konzept)**
 4. **Haft:** 1 Minute pro Stern. Countdown in der Test-Anzeige. **(Konzept)**

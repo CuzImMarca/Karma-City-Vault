@@ -29,7 +29,7 @@ Reihenfolge (2026-12-08): erst den Kern auf einem kleinen Test-Gelände testen, 
 Fertig, wenn: Ärzte und Polizei werden gebraucht.
 - [x] Waffen und Kampf ([[Waffen und Kampf]], Blatt bestätigt und gebaut 2026-12-13; Mehrspieler-Test durch dich offen)
 - [ ] Am-Boden-Zustand ([[Am-Boden-Zustand]], Blatt: Vorschlag)
-- [ ] Arzt-Job
+- [ ] ~~Arzt-Job~~ (gestrichen 2026-12-13, siehe [[Am-Boden-Zustand]])
 - [ ] Schwarzgeld, Hehler
 - [ ] Juwelier-Raub
 - [ ] Fahrzeuge, Garage

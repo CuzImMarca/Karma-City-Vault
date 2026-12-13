@@ -1,8 +1,8 @@
 ---
 type: feature
 project: Karma-City
-status: vorschlag
-updated: 2026-12-12
+status: bestätigt
+updated: 2026-12-13
 tags:
   - karma-city
   - feature
@@ -10,66 +10,80 @@ tags:
 
 # Am-Boden-Zustand
 
-**Status:** Vorschlag
+**Status:** Bestätigt (2026-12-13)
 Gebaut wird nur „Bestätigt“. Offene Fragen → bleibt „Vorschlag“ (Regeln G1, G2 in CLAUDE.md).
 
-Kennzeichnung: **(Konzept)** = steht im [[Spielkonzept]] · **(Vorschlag)** = von Claude vorgeschlagen, noch nicht entschieden.
+Kennzeichnung: **(Konzept)** = steht im [[Spielkonzept]] · **(Nutzer)** = vom Nutzer entschieden · **(Vorschlag)** = von Claude vorgeschlagen, noch nicht entschieden.
 
 ## Ziel
-Wer niedergeschossen wird, ist nicht sofort tot, sondern liegt eine Zeit lang am Boden. In dieser Zeit können andere eingreifen: wiederbeleben, festnehmen oder erledigen. „Verlieren darf wehtun, aber nicht frustrieren.“ **(Konzept)**
+Wer niedergeschossen wird, liegt kurz am Boden statt sofort zu sterben. Sterben soll schnell gehen und kein Weltuntergang sein, aber immer etwas kosten. Viel schießen und „Scheiße bauen“ soll Spaß machen, ohne lange Wartezeiten oder Abhängigkeit von anderen Spielern. **(Nutzer, 2026-12-13)**
 
 ## Ablauf
-Zustände: **Steht → Am Boden → (Wiederbelebt | Festgenommen | Erledigt | Ausgeblutet)**
+Zustände: **Steht → Am Boden → (Aufgeholfen | Erledigt | Festgenommen | Ausgeblutet | Ins Krankenhaus)**
 
-1. **Zu Boden gehen:** Lebenspunkte fallen auf 0 → statt zu sterben, legt sich die Figur hin. **(Konzept: Niedergeschossene / Vorschlag: jeder Schaden, der auf 0 bringt)**
-2. **Am Boden:** 60 Sekunden, Countdown auf dem Bildschirm. **(Konzept: 60 s)**
-   - Nicht laufen, nicht springen, keine Werkzeuge. **(Vorschlag)**
+1. **Zu Boden gehen:** Leben fällt auf 0 durch Schüsse (Spieler oder NPC-Polizei). **(Nutzer)**
+2. **Am Boden: 30 s**, Countdown auf dem Bildschirm. Nur langsam kriechen (Tempo 3), keine Werkzeuge. **(Nutzer)**
    - Laufender Raub und Job-Schicht brechen ab. **(Vorschlag)**
-   - Mitgetragene Beute fällt. **(Konzept)** Was genau damit passiert: siehe Offene Fragen.
+   - Mitgetragene Raub-Beute fällt als Tasche; wer sie aufhebt, trägt sie als eigene Beute weiter. Polizei im Dienst beschlagnahmt sie. **(Nutzer)**
 3. **Ausgänge:**
 
 | Ausgang | Wer | Folge |
 |---|---|---|
-| Wiederbelebt | Arzt (kommt mit [[Roadmap]] „Arzt-Job“), später Crew mit Verbandskasten | Steht auf, behält alles **(Konzept)** |
-| Festgenommen | Polizist im Dienst (auch NPC-Polizei), nur bei Fahndung | Handschellen wie bei Betäubten → Haft wie in [[Festnahme und Gefängnis]] **(Konzept)** |
-| Erledigt | Gegner | Tot, Respawn im Krankenhaus, Teil des Bargelds fällt **(Konzept)** |
-| Ausgeblutet | Niemand, 60 s vorbei | Respawn im Krankenhaus mit Gebühr **(Konzept)** |
+| Aufgeholfen | Jeder andere Spieler, Knopf halten | Steht vor Ort auf, behält alles, kostenlos **(Nutzer)** |
+| Erledigt | Gegner: 3 Treffer auf den Liegenden oder Knopf „Erledigen“ 3 s halten | Krankenhaus, Sachen fallen **(Nutzer)**; Karma und Sterne bzw. Polizei-Warnung siehe [[Waffen und Kampf]] |
+| Festgenommen | Polizist im Dienst (auch NPC), nur bei Fahndung | Handschellen → Haft wie in [[Festnahme und Gefängnis]] **(Konzept)** |
+| Ausgeblutet | Niemand, 30 s vorbei | Krankenhaus, kostenlos, Sachen fallen **(Nutzer)** |
+| Ins Krankenhaus | Liegender selbst, Knopf | Sofort Krankenhaus, Gebühr, Sachen fallen **(Nutzer)** |
+
+**Sachen fallen** heißt immer: Waffen, Munition und 35 % von Bargeld und Schwarzgeld (je höchstens 10.000 $), wie in [[Waffen und Kampf]]. Egal wie man stirbt, man verliert etwas. **(Nutzer)**
+
+## Gesuchte
+- Gesuchte, die ausbluten, kommen direkt in Haft. Die Sterne bestimmen die Haftzeit (1 Min pro Stern), Sachen fallen trotzdem. **(Nutzer)**
+- Haft wird auch abgesessen, wenn man in der Zelle stirbt (wie schon gebaut). **(Nutzer)**
+- Gesuchte bekommen den Knopf „Ins Krankenhaus“ nicht (sonst Flucht in die sichere Zone). **(Vorschlag)**
+- Die Polizei bekommt für Ausgeblutete kein Karma (niemand hat festgenommen). **(Vorschlag)**
 
 ## Abbruch
-- Wiederbelebung, Festnahme und Erledigen beenden den Zustand sofort. **(Konzept)**
-- In Haft gibt es kein Am-Boden: Tod in der Zelle bleibt wie bisher (Neustart in der Zelle). **(Vorschlag)**
-- Figur zurücksetzen (Esc → Zurücksetzen) am Boden zählt als Ausgeblutet, damit man sich nicht der Festnahme entzieht. **(Vorschlag)**
+- Aufhelfen, Erledigen, Festnahme, Ausbluten und der Krankenhaus-Knopf beenden den Zustand sofort. Die erste fertige Aktion zählt (Regel B4). **(Vorschlag)**
+- Zurücksetzen (Esc) am Boden zählt wie Erledigt. **(Nutzer)**
+- In Haft gibt es kein Am-Boden: Tod in der Zelle bleibt wie bisher. **(Vorschlag)**
 
 ## Spieler verlässt das Spiel
-- Am Boden gehen zählt wie Ausgeblutet (Gebühr wird abgezogen). **(Vorschlag)**
-- Mit Fahndung: Haft beim nächsten Beitritt, wie schon gebaut ([[Karma und Fahndung]]).
+- Verlassen am Boden zählt wie Erledigt: Sachen fallen an der Stelle. **(Nutzer)**
+- Mit Fahndung zusätzlich Haft beim nächsten Beitritt, wie schon gebaut.
 
 ## Gleichzeitig
-- Polizist, Arzt und Gegner am selben Spieler: Die erste fertige Aktion zählt, alle anderen werden ignoriert (Regel B4). **(Vorschlag)**
-- Zwei Polizisten: nur einer bekommt das Karma für die Festnahme (wie bisher). **(Konzept)**
+- Mehrere helfen auf oder erledigen gleichzeitig: Die erste fertige Aktion zählt, die anderen brechen ab. **(Vorschlag)**
+
+## Arzt
+- Der Arzt-Job wird gestrichen: zu viel Abhängigkeit von anderen Spielern. **(Nutzer, 2026-12-13; weicht vom Konzept ab)**
 
 ## Zahlen
 Genaue Werte später in `Config/DownedConfig.luau` (Regel B13).
-- Dauer am Boden: 60 s **(Konzept)**
-- Handschellen-Reichweite: wie bei Betäubten, 6 Studs **(Vorschlag)**
-- Krankenhaus-Gebühr: offen
-- Bargeld, das beim Erledigen fällt: offen („Teil“) **(Konzept)**
+- Am Boden: 30 s, Kriech-Tempo 3 **(Nutzer)**
+- Erledigen-Knopf: 3 s halten, bis 6 Studs **(Nutzer: 3 s; Reichweite Vorschlag)**
+- Aufhelfen: siehe Offene Fragen
+- Krankenhaus-Gebühr: 10 % des Bargelds, höchstens 500 $, nie unter 0 **(Nutzer)**
+- Aufstehen nach dem Aufhelfen mit 25 Leben **(Vorschlag)**
 
 ## Betroffene Systeme
 - Neues System für den Zustand (Name kommt mit dem Steckbrief, S1)
-- ArrestService (Handschellen auch an Am-Boden-Spielern), NpcPoliceService
-- RobberyService (Raub abbrechen, Beute), JobService (Schicht abbrechen)
-- MoneyService (Gebühr, fallendes Bargeld), SpawnService (Krankenhaus)
-- Später: Arzt-Job (Wiederbeleben, +15 Karma laut Konzept)
+- CombatService (0 Leben → zu Boden statt Tod, Treffer auf Liegende), DropService (Fallen bei allen Ausgängen außer Aufgeholfen und Festgenommen)
+- ArrestService (Handschellen an Liegenden, Haft beim Ausbluten), NpcPoliceService
+- RobberyService (Beute-Tasche), JobService (Schicht abbrechen), MoneyService (Gebühr), SpawnService (Krankenhaus)
 
 ## Optik
 - Figur liegt am Boden, Countdown groß in der Bildschirmmitte. **(Vorschlag)**
-- Symbol über dem Kopf, damit Ärzte und Polizei Liegende finden (graues Platzhalter-Symbol). **(Vorschlag)**
+- Symbol über dem Kopf, damit andere Liegende finden (graues Platzhalter-Symbol). **(Vorschlag)**
+
+## Leben, Medkit, Aufhelfen (2026-12-13)
+- Leben heilt wieder von selbst: nach 8 s ohne Schaden +10 Leben pro Sekunde. **(Nutzer)** Gilt auch für [[Waffen und Kampf]].
+- Selbst aufstehen nur mit Medkit: 5 s halten, Medkit wird verbraucht. **(Nutzer)** Medkit als Item im Krankenhaus für 250 $ Bargeld. **(Vorschlag)**
+- Aufhelfen durch andere: 5 s halten, ohne Medkit. **(Nutzer)**
+
+## Festnahme am Boden
+- Es fallen keine Sachen. Man verliert nur Illegales: Raub-Beute und das gesamte Schwarzgeld. **(Nutzer)** Gilt für jede Festnahme, auch ohne Am-Boden (Änderung an [[Festnahme und Gefängnis]]).
+- Illegale Items sollen später im Inventar sichtbar markiert sein (z. B. rot), damit klar ist, was bei einer Festnahme verschwindet. **(Nutzer, Idee für die Inventar-Anzeige)**
 
 ## Offene Fragen
-1. **Womit kommt man zu Boden?** Es gibt noch keine Waffen und keinen Schaden im Spiel. Ohne Schadensquelle kann der Zustand nur über einen Test-Befehl ausgelöst werden. Vorschlag: zuerst ein eigenes Blatt „Waffen und Kampf“ (eine einfache Waffe) vor oder zusammen mit diesem Blatt, und solange einen Test-Befehl `/boden`.
-2. **Beute am Boden:** Ist sie einfach weg (wie jetzt beim Tod) oder liegt sie als Tasche da, die andere aufheben können?
-3. **Krankenhaus-Gebühr:** Wie hoch? Was, wenn man nicht genug Bargeld hat (Vorschlag: so viel wie da ist, nie unter 0)?
-4. **Erledigen:** Schon jetzt als Knopf (Halten), oder erst mit dem Waffen-System? Wie viel Bargeld fällt, und kann man es aufheben?
-5. **Früher aufgeben:** Gibt es einen Knopf „Ins Krankenhaus“, um nicht 60 s zu warten (z. B. wenn kein Arzt online ist)?
-6. **Bewegung am Boden:** Gar nicht, oder langsam kriechen (z. B. hinter eine Deckung)?
+Keine.

@@ -86,7 +86,7 @@ Genaue Werte später in `Config/WeaponConfig.luau` (Regel B13). Alles **(Vorschl
 - Pistole im Waffenladen: 2.500 $ (Zahl vom Nutzer als Beispiel)
 - Munition: 12 Schuss für 100 $
 - NPC-Polizei-Schuss: 15 Schaden
-- Leben regeneriert nicht von selbst (Roblox-Standard ausschalten), damit Kämpfe und Ärzte Gewicht haben
+- Leben heilt von selbst: nach 8 s ohne Schaden +10 Leben pro Sekunde (geändert 2026-12-13, Arzt-Job gestrichen, siehe [[Am-Boden-Zustand]]) **(Nutzer)**
 
 ## Betroffene Systeme
 - Neues System für Waffen und Schaden, neuer Waffenladen (Namen kommen mit dem Steckbrief, S1)
