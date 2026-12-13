@@ -104,6 +104,7 @@ Genaue Werte später in `Config/WeaponConfig.luau` (Regel B13). Alles **(Vorschl
 - Alles fällt als Items auf den Boden und kann aufgehoben werden. **(Nutzer)**
 - Autos bleiben beim Besitzer. **(Nutzer)**
 - Gilt bei jedem Erledigen, auch durch NPC-Polizei oder Sturz. **(Vorschlag)**
+- Ausnahme: Tod in der Haftzelle, dann fällt nichts. **(Vorschlag)**
 - Liegezeit: 60 s, danach verschwindet es. **(Vorschlag)**
 - Aufheben darf jeder (auch der Täter). **(Vorschlag)**
 - Ein Polizist im Dienst, der Schwarzgeld aufhebt, beschlagnahmt es: es verschwindet, der Polizist bekommt nichts. **(Vorschlag)**
@@ -114,3 +115,4 @@ Genaue Werte später in `Config/WeaponConfig.luau` (Regel B13). Alles **(Vorschl
 
 ## Offene Fragen
 1. **NPC-Polizei treffen:** Kann man NPC-Polizisten anschießen? Vorerst nein (Kugel stoppt an ihnen).
+2. **Kampf verlassen:** Wer kurz vor dem Erledigen das Spiel verlässt, behält alles. Später Strafe (z. B. Drop beim Verlassen kurz nach einem Treffer)?
