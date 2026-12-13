@@ -34,7 +34,7 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 | Southside (Hood, Süden) | Kiosk, Hehler, Waschsalon, Revier | Illegale Seite, weit weg von der Wache |
 | Highway West | Tankstelle, Diner, Autohaus, Motel, Waschstraße | Stadtrand, Durchgangsverkehr |
 | Gewerbe West | Deko-Gewerbe | Füllt den Streifen zwischen Highway und Downtown |
-| Industrie und Hafen (Osten) | Lieferdepot, Werkstatt, Lager, Pier | Lange Wege für Lieferungen und Schmuggel |
+| Industrie und Hafen (Osten) | Lieferdepot, Werkstatt, Waffenladen, Lager, Pier | Lange Wege für Lieferungen und Schmuggel |
 
 ## Orte
 | Nr. | Ort | Wofür | Phase |
@@ -55,6 +55,7 @@ Maße stehen im Projekt in `docs/map/layout.json`; das Bild und die Stadt in Stu
 | 14 | Lieferdepot | Job Lieferfahrer | 1 |
 | 15 | Lagerhallen | Lager-Überfall mit Crew | 3 |
 | 16 | Werkstatt | Job Mechaniker | 2 |
+| 19 | Waffenladen | Pistole und Munition für Bargeld, gegenüber vom Supermarkt ([[Waffen und Kampf]]) | 2 |
 | 17 | Hafen-Pier | Ziel für Schmuggel | 2 |
 | 18 | Hinterhof (Southside) | Crew-Revierpunkt | 3 |
 
