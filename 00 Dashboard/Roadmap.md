@@ -27,7 +27,8 @@ Reihenfolge (2026-12-08): erst den Kern auf einem kleinen Test-Gelände testen, 
 
 ## Phase 2 – Rollen
 Fertig, wenn: Ärzte und Polizei werden gebraucht.
-- [ ] Am-Boden-Zustand
+- [ ] Waffen und Kampf ([[Waffen und Kampf]], Blatt: Vorschlag; vor dem Am-Boden-Zustand, 2026-12-12)
+- [ ] Am-Boden-Zustand ([[Am-Boden-Zustand]], Blatt: Vorschlag)
 - [ ] Arzt-Job
 - [ ] Schwarzgeld, Hehler
 - [ ] Juwelier-Raub
