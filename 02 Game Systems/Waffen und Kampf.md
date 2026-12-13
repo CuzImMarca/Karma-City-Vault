@@ -56,7 +56,7 @@ Zwei Wege **(Nutzer)**:
 |---|---|
 | Neutralen, nicht gesuchten Spieler erledigen | −150 Karma und sofort 3 Sterne **(Konzept)**; zählt erst beim Erledigen, nicht beim Zu-Boden-Bringen **(Nutzer)** |
 | Polizist erledigt nicht gesuchten Spieler | erstmal kein Karma-Abzug, Warnung, beim 3. Mal Dienstende und Sperre **(Nutzer)**, siehe Polizei |
-| Treffer auf nicht Gesuchten (ohne Erledigen) | 1 Stern **(Nutzer)** |
+| Treffer auf nicht Gesuchten (ohne Erledigen) | 1 Stern **(Nutzer)**, pro Ziel höchstens alle 60 s **(Vorschlag)** |
 | Auf Gesuchte schießen | keine Strafe **(Vorschlag)** |
 
 ## Sichere Orte
@@ -113,4 +113,4 @@ Genaue Werte später in `Config/WeaponConfig.luau` (Regel B13). Alles **(Vorschl
 - Waffen und Munition kommen gleich in ein kleines Inventar (eigenes System mit Steckbrief). Spätere Items (Autoschlüssel usw.) hängen sich dort an. **(Nutzer)**
 
 ## Offene Fragen
-Keine.
+1. **NPC-Polizei treffen:** Kann man NPC-Polizisten anschießen? Vorerst nein (Kugel stoppt an ihnen).
