@@ -50,6 +50,8 @@ Zwei Wege **(Nutzer)**:
 - Die Dienstpistole fällt beim Erledigen nur mit geringer Chance (5–10 %, Startwert 7 %) als normale Pistole auf den Boden **(Nutzer; Startwert Vorschlag)**, sonst verschwindet sie. Beim Dienstende verschwindet sie immer. **(Vorschlag)**
 - Erledigt ein Polizist einen nicht Gesuchten: erstmal kein Karma-Abzug (nicht zu streng; weicht vom Konzept ab), nur eine Warnung. **(Nutzer, 2026-12-13)** Beim 3. Mal endet der Dienst und er ist vorerst für den Polizeidienst gesperrt. **(Nutzer)** Sperre 30 min Spielzeit **(Vorschlag)**, Zähler wird gespeichert **(Nutzer)** und nach der Sperre zurückgesetzt. **(Vorschlag)**
 - NPC-Polizei schießt abhängig von den Sternen, ab 4 Sternen auf jeden Fall. **(Nutzer)** Bei 1–3 Sternen nur Taser. **(Nutzer)**
+- Dienstmunition: 36 Schuss bei Dienstbeginn und nach jedem Respawn im Dienst, nicht gespeichert. **(Vorschlag)**
+- NPC-Schuss: erst nach der Warnung „Stehen bleiben!“, 1 Schuss pro Sekunde, Reichweite 60 Studs, trifft zu 50 %. **(Vorschlag)**
 
 ## Folgen für Karma und Fahndung
 | Was | Folge |

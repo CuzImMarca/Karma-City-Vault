@@ -7,6 +7,12 @@ tags:
 
 # Changelog
 
+## 2026-12-13
+- Mechanik-Blatt [[Waffen und Kampf]] bestätigt und gebaut: Inventar (Items werden gespeichert), Pistole (20 Schaden, Kopf ×2, 12 Schuss, Nachladen 2 s), 100 Leben ohne Heilung, sichere Zonen am Krankenhaus und am Erst-Start. Treffer auf Unschuldige 1 Stern, Erledigen −150 Karma und 3 Sterne.
+- Wer erledigt wird, lässt Waffen, Munition und 35 % von Bargeld und Schwarzgeld (je höchstens 10.000 $) fallen, 60 s zum Aufheben. Polizei beschlagnahmt Schwarzgeld.
+- Waffenladen gegenüber vom Supermarkt: Pistole 2.500 $, 12 Schuss 100 $, ab Stufe „Unterwelt“ gesperrt.
+- Polizei: Dienstpistole im Dienst (fällt nur zu 7 %), Warnung beim Erledigen Unschuldiger, bei der 3. Dienstende mit 30 Min Sperre (Spielzeit, gespeichert). NPC-Polizei schießt ab 4 Sternen. Test-Befehl `/waffe`.
+
 ## 2026-12-12
 - Phase 1, Schritt 9: Spielstand wird gespeichert (DataService). Karma, Bargeld, Schwarzgeld und gekaufte Haus-Upgrades bleiben erhalten. Wer in Haft oder mit Sternen geht, sitzt beim nächsten Beitritt die Strafe ab. Speichern beim Verlassen, alle 2 Minuten und beim Herunterfahren.
 

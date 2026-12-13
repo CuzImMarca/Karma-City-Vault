@@ -1,7 +1,7 @@
 ---
 type: dashboard
 project: Karma-City
-updated: 2026-12-12
+updated: 2026-12-13
 tags:
   - karma-city
 ---
@@ -27,6 +27,7 @@ tags:
 - [x] Phase 1, Schritt 7: Haus mit Upgrades (Büro, Zweite Etage), [[Haus]], 24 Häuser im Wohnviertel (2026-12-11, Mehrspieler-Test durch dich offen)
 - [x] Phase 1, Schritt 8: NPC-Polizei als Ersatz, [[NPC-Polizei]] (2026-12-11, Spielgefühl durch dich offen)
 - [x] Phase 1, Schritt 9: Spielstand speichern (Karma, Bargeld, Schwarzgeld, Haus-Upgrades, offene Strafe; 2026-12-12)
+- [x] Phase 2: Waffen und Kampf ([[Waffen und Kampf]]): Inventar, Pistole, Schießen, Leben, sichere Zonen, Fallenlassen, Waffenladen, Dienstpistole, NPC-Polizei schießt (2026-12-13, Mehrspieler-Test durch dich offen)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
 
 ## Offene Fragen
