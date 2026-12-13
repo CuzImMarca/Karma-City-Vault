@@ -68,7 +68,7 @@ Je tiefer im Minus, desto mehr bringt jedes Verbrechen: Beute-Multiplikator von 
 | Juwelier, Einbruch, Schmuggelfahrt | −30 bis −50 |
 | Lager-Überfall, Kopfgeldauftrag | −80 bis −120 |
 | Neutralen, nicht gesuchten Spieler töten | −150 und sofort 3 Sterne |
-| Polizist tötet nicht gesuchten Spieler | −200 und Suspendierung |
+| Polizist tötet nicht gesuchten Spieler | Warnung, beim 3. Mal Dienstsperre (siehe [[Waffen und Kampf]]) |
 
 ### Fahndungsstufe (Heat)
 - Steigt durch beobachtete Verbrechen, Alarme und Angriffe auf Polizisten.
@@ -101,7 +101,7 @@ Jeder Raub löst einen Alarm aus, der bei allen Polizisten im Dienst auf Karte u
 - **Ausrüstung:** Taser, Handschellen, Streifenwagen, Schutzweste, nur für Polizisten.
 - **Verdienst:** Grundlohn pro Minute im Dienst, Prämie pro Festnahme, 25 % des beschlagnahmten Schwarzgelds.
 - **Ränge:** Polizist (+2), Kommissar (+3) mit besseren Fahrzeugen und Kopfgeld-Brett.
-- **Gegen Machtmissbrauch:** Nicht gesuchte Spieler dürfen weder festgenommen noch getötet werden (−200 Karma, Suspendierung).
+- **Gegen Machtmissbrauch:** Nicht gesuchte Spieler dürfen weder festgenommen noch getötet werden (Warnung, beim 3. Mal Dienstsperre; siehe [[Waffen und Kampf]]).
 - **NPC-Ersatz:** Unter 2 Spieler-Polizisten pro 10 Spieler rückt NPC-Polizei aus, Stärke nach Fahndungsstufe.
 
 ### Ärzte

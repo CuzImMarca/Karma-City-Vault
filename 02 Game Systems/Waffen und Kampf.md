@@ -47,13 +47,15 @@ Zwei Wege **(Nutzer)**:
 
 ## Polizei
 - Polizisten im Dienst bekommen eine Dienstpistole zusätzlich zum Taser. **(Nutzer)**
+- Die Dienstpistole fällt beim Erledigen nur mit geringer Chance (5–10 %, Startwert 7 %) als normale Pistole auf den Boden **(Nutzer; Startwert Vorschlag)**, sonst verschwindet sie. Beim Dienstende verschwindet sie immer. **(Vorschlag)**
+- Erledigt ein Polizist einen nicht Gesuchten: erstmal kein Karma-Abzug (nicht zu streng; weicht vom Konzept ab), nur eine Warnung. **(Nutzer, 2026-12-13)** Beim 3. Mal endet der Dienst und er ist vorerst für den Polizeidienst gesperrt. **(Nutzer)** Sperre 30 min Spielzeit **(Vorschlag)**, Zähler wird gespeichert **(Nutzer)** und nach der Sperre zurückgesetzt. **(Vorschlag)**
 - NPC-Polizei schießt abhängig von den Sternen, ab 4 Sternen auf jeden Fall. **(Nutzer)** Bei 1–3 Sternen nur Taser. **(Nutzer)**
 
 ## Folgen für Karma und Fahndung
 | Was | Folge |
 |---|---|
 | Neutralen, nicht gesuchten Spieler erledigen | −150 Karma und sofort 3 Sterne **(Konzept)**; zählt erst beim Erledigen, nicht beim Zu-Boden-Bringen **(Nutzer)** |
-| Polizist erledigt nicht gesuchten Spieler | −200 Karma und Suspendierung **(Konzept)** |
+| Polizist erledigt nicht gesuchten Spieler | erstmal kein Karma-Abzug, Warnung, beim 3. Mal Dienstende und Sperre **(Nutzer)**, siehe Polizei |
 | Treffer auf nicht Gesuchten (ohne Erledigen) | 1 Stern **(Nutzer)** |
 | Auf Gesuchte schießen | keine Strafe **(Vorschlag)** |
 
