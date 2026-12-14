@@ -36,6 +36,7 @@ tags:
 - [ ] NPC-Polizei Warnung: reichen die 3 s nach „Polizei: Stehen bleiben!“, um auf „Aufgeben“ zu drücken
 - [ ] Waffen und Kampf ([[Waffen und Kampf]]) mit 2 Spielern
 - [ ] Zivile Jobs ([[Zivile Jobs]]): zu spät liefern (kein Bonus), Schicht endet bei Karma unter Job-Stufe und bei Polizeidienst, Polizist kann keine Schicht starten, 2 Spieler gleichzeitig im selben Job
+- [ ] Karte ([[Karten-Plan]]) Spielgefühl: Straßenbreite für 2 Autos, Laufwege zu Fuß, wirkt die Stadt dicht genug
 
 ## Offene Fragen
 - [ ] Arbeitstitel? (Schauplatz entschieden 2026-12-10: US-Stadt heute)
