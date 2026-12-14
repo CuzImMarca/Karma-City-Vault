@@ -117,4 +117,4 @@ Genaue Werte später in `Config/WeaponConfig.luau` (Regel B13). Alles **(Vorschl
 
 ## Offene Fragen
 1. **NPC-Polizei treffen:** Kann man NPC-Polizisten anschießen? Vorerst nein (Kugel stoppt an ihnen).
-2. **Kampf verlassen:** Wer kurz vor dem Erledigen das Spiel verlässt, behält alles. Später Strafe (z. B. Drop beim Verlassen kurz nach einem Treffer)?
+2. **Kampf verlassen:** Wer kurz vor dem Erledigen das Spiel verlässt, behält alles. Teilweise gelöst: Verlassen am Boden zählt wie Erledigt ([[Am-Boden-Zustand]]). Offen: Verlassen kurz nach einem Treffer, noch stehend.
