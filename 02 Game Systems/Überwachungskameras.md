@@ -30,7 +30,7 @@ Gewalt gibt nur Sterne, wenn sie gesehen wird. Kameras an Hauptplätzen decken B
 | Karma (−150 beim Erledigen) | wird immer abgezogen | wird immer abgezogen **(Nutzer)** |
 
 ## Bau-Reihenfolge
-- Erst [[Am-Boden-Zustand]] bauen. Dabei fragen Treffer und Erledigen an einer Stelle „gesehen?“; bis Kameras da sind, ist die Antwort immer „ja“ (wie jetzt). Danach Kameras als eigenes System, ohne Am-Boden umzubauen. **(Vorschlag)**
+- Erst [[Am-Boden-Zustand]] bauen. Dabei fragen Treffer und Erledigen an einer Stelle „gesehen?“; bis Kameras da sind, ist die Antwort immer „ja“ (wie jetzt). Danach Kameras als eigenes System, ohne Am-Boden umzubauen. **(Nutzer, 2026-12-14)**
 
 ## Offene Fragen
 1. **Aussehen und Orte:** Wie Kameras aussehen und wo sie stehen (erklärt der Nutzer später). Braucht die Karte zusätzliche Gassen?
