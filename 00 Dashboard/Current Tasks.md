@@ -35,6 +35,7 @@ tags:
 - [ ] NPC-Polizei ([[NPC-Polizei]]) Spielgefühl: kann man gut entkommen, wo tauchen sie auf, Ein Spieler-Polizist und ein NPC jagen denselben Spieler
 - [ ] NPC-Polizei Warnung: reichen die 3 s nach „Polizei: Stehen bleiben!“, um auf „Aufgeben“ zu drücken
 - [ ] Waffen und Kampf ([[Waffen und Kampf]]) mit 2 Spielern
+- [ ] Zivile Jobs ([[Zivile Jobs]]): zu spät liefern (kein Bonus), Schicht endet bei Karma unter Job-Stufe und bei Polizeidienst, Polizist kann keine Schicht starten, 2 Spieler gleichzeitig im selben Job
 
 ## Offene Fragen
 - [ ] Arbeitstitel? (Schauplatz entschieden 2026-12-10: US-Stadt heute)
