@@ -1,7 +1,7 @@
 ---
 type: dashboard
 project: Karma-City
-updated: 2026-12-13
+updated: 2026-12-14
 tags:
   - karma-city
 ---
@@ -29,6 +29,12 @@ tags:
 - [x] Phase 1, Schritt 9: Spielstand speichern (Karma, Bargeld, Schwarzgeld, Haus-Upgrades, offene Strafe; 2026-12-12)
 - [x] Phase 2: Waffen und Kampf ([[Waffen und Kampf]]): Inventar, Pistole, Schießen, Leben, sichere Zonen, Fallenlassen, Waffenladen, Dienstpistole, NPC-Polizei schießt (2026-12-13, Mehrspieler-Test durch dich offen)
 - [ ] Später: Test-Anzeige, Meldungen und Alarm an den UI-Stil anpassen (sind bewusst schlicht, 2026-12-10)
+
+## Offene Tests (durch dich, später alles auf einmal)
+- [ ] Haus ([[Haus]]) mit 2 Spielern (Studio: Test → Clients and Servers): zweiter Spieler am selben Haus kann weder beziehen noch kaufen und bekommt „Das Haus gehört …“
+- [ ] NPC-Polizei ([[NPC-Polizei]]) Spielgefühl: kann man gut entkommen, wo tauchen sie auf, Ein Spieler-Polizist und ein NPC jagen denselben Spieler
+- [ ] NPC-Polizei Warnung: reichen die 3 s nach „Polizei: Stehen bleiben!“, um auf „Aufgeben“ zu drücken
+- [ ] Waffen und Kampf ([[Waffen und Kampf]]) mit 2 Spielern
 
 ## Offene Fragen
 - [ ] Arbeitstitel? (Schauplatz entschieden 2026-12-10: US-Stadt heute)
