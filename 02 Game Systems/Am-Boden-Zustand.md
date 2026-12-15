@@ -32,7 +32,7 @@ Zustände: **Steht → Am Boden → (Aufgeholfen | Erledigt | Festgenommen | Aus
 | Aufgeholfen | Jeder andere Spieler, Knopf halten | Steht vor Ort auf, behält alles, kostenlos **(Nutzer)** |
 | Erledigt | Gegner: 3 Treffer auf den Liegenden oder Knopf „Erledigen“ 3 s halten | Krankenhaus, Sachen fallen **(Nutzer)**; Karma und Sterne bzw. Polizei-Warnung siehe [[Waffen und Kampf]] |
 | Festgenommen | Polizist im Dienst (auch NPC), nur bei Fahndung | Handschellen → Haft wie in [[Festnahme und Gefängnis]] **(Konzept)** |
-| Ausgeblutet | Niemand, 30 s vorbei | Krankenhaus, kostenlos, Sachen fallen **(Nutzer)** |
+| Ausgeblutet | Niemand, 30 s vorbei | Krankenhaus, kostenlos, Sachen fallen **(Nutzer)**; für den Schützen, der zu Boden geschossen hat, wie Erledigt (Karma, Sterne nur wenn gesehen); sitzt der Schütze schon in Haft, nur Karma, keine Sterne **(Nutzer, 2026-12-15)** |
 | Ins Krankenhaus | Liegender selbst, Knopf | Sofort Krankenhaus, Gebühr, Sachen fallen **(Nutzer)** |
 
 **Sachen fallen** heißt immer: Waffen, Munition und 35 % von Bargeld und Schwarzgeld (je höchstens 10.000 $), wie in [[Waffen und Kampf]]. Egal wie man stirbt, man verliert etwas. **(Nutzer)**
@@ -45,7 +45,7 @@ Zustände: **Steht → Am Boden → (Aufgeholfen | Erledigt | Festgenommen | Aus
 
 ## Abbruch
 - Aufhelfen, Erledigen, Festnahme, Ausbluten und der Krankenhaus-Knopf beenden den Zustand sofort. Die erste fertige Aktion zählt (Regel B4). **(Vorschlag)**
-- Zurücksetzen (Esc) am Boden zählt wie Erledigt. **(Nutzer)**
+- Zurücksetzen (Esc) am Boden zählt wie Erledigt. **(Nutzer)** Die Folgen bekommt, wer zu Boden geschossen hat, auch beim Verlassen. **(Vorschlag, gebaut 2026-12-15)**
 - In Haft gibt es kein Am-Boden: Tod in der Zelle bleibt wie bisher. **(Vorschlag)**
 
 ## Spieler verlässt das Spiel

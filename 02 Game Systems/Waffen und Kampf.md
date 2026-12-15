@@ -58,7 +58,7 @@ Zwei Wege **(Nutzer)**:
 |---|---|
 | Neutralen, nicht gesuchten Spieler erledigen | −150 Karma und sofort 3 Sterne **(Konzept)**; zählt erst beim Erledigen, nicht beim Zu-Boden-Bringen **(Nutzer)** |
 | Polizist erledigt nicht gesuchten Spieler | erstmal kein Karma-Abzug, Warnung, beim 3. Mal Dienstende und Sperre **(Nutzer)**, siehe Polizei |
-| Treffer auf nicht Gesuchten (ohne Erledigen) | 1 Stern **(Nutzer)**, pro Ziel höchstens alle 60 s **(Vorschlag)** |
+| Treffer auf nicht Gesuchten (ohne Erledigen) | 1 Stern **(Nutzer)**, pro Ziel höchstens alle 60 s **(Vorschlag)**; nur wenn eine Kamera es sieht **(Nutzer, 2026-12-15)** |
 | Auf Gesuchte schießen | keine Strafe **(Vorschlag)** |
 
 ## Sichere Orte
