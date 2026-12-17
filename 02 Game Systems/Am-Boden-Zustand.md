@@ -22,7 +22,7 @@ Wer niedergeschossen wird, liegt kurz am Boden statt sofort zu sterben. Sterben 
 Zustände: **Steht → Am Boden → (Aufgeholfen | Erledigt | Festgenommen | Ausgeblutet | Ins Krankenhaus)**
 
 1. **Zu Boden gehen:** Leben fällt auf 0 durch Schüsse (Spieler oder NPC-Polizei). **(Nutzer)**
-2. **Am Boden: 30 s**, Countdown auf dem Bildschirm. Nur langsam kriechen (Tempo 3), keine Werkzeuge. **(Nutzer)**
+2. **Am Boden: 20 s** (vorher 30 s, Nutzer 2026-12-17), Countdown auf dem Bildschirm. Nur langsam kriechen (Tempo 3), keine Werkzeuge. **(Nutzer)**
    - Laufender Raub und Job-Schicht brechen ab. **(Vorschlag)**
    - Mitgetragene Raub-Beute fällt als Tasche; wer sie aufhebt, trägt sie als eigene Beute weiter. Polizei im Dienst beschlagnahmt sie. **(Nutzer)**
 3. **Ausgänge:**
@@ -32,7 +32,7 @@ Zustände: **Steht → Am Boden → (Aufgeholfen | Erledigt | Festgenommen | Aus
 | Aufgeholfen | Jeder andere Spieler, Knopf halten | Steht vor Ort auf, behält alles, kostenlos **(Nutzer)** |
 | Erledigt | Gegner: 3 Treffer auf den Liegenden oder Knopf „Erledigen“ 3 s halten | Krankenhaus, Sachen fallen **(Nutzer)**; Karma und Sterne bzw. Polizei-Warnung siehe [[Waffen und Kampf]] |
 | Festgenommen | Polizist im Dienst (auch NPC), nur bei Fahndung | Handschellen → Haft wie in [[Festnahme und Gefängnis]] **(Konzept)** |
-| Ausgeblutet | Niemand, 30 s vorbei | Krankenhaus, kostenlos, Sachen fallen **(Nutzer)**; für den Schützen, der zu Boden geschossen hat, wie Erledigt (Karma, Sterne nur wenn gesehen); sitzt der Schütze schon in Haft, nur Karma, keine Sterne **(Nutzer, 2026-12-15)** |
+| Ausgeblutet | Niemand, 20 s vorbei | Krankenhaus, kostenlos, Sachen fallen **(Nutzer)**; für den Schützen, der zu Boden geschossen hat, wie Erledigt (Karma, Sterne nur wenn gesehen); sitzt der Schütze schon in Haft, nur Karma, keine Sterne **(Nutzer, 2026-12-15)** |
 | Ins Krankenhaus | Liegender selbst, Knopf | Sofort Krankenhaus, Gebühr, Sachen fallen **(Nutzer)** |
 
 **Sachen fallen** heißt immer: Waffen, Munition und 35 % von Bargeld und Schwarzgeld (je höchstens 10.000 $), wie in [[Waffen und Kampf]]. Egal wie man stirbt, man verliert etwas. **(Nutzer)**
@@ -51,6 +51,7 @@ Zustände: **Steht → Am Boden → (Aufgeholfen | Erledigt | Festgenommen | Aus
 ## Spieler verlässt das Spiel
 - Verlassen am Boden zählt wie Erledigt: Sachen fallen an der Stelle. **(Nutzer)**
 - Mit Fahndung zusätzlich Haft beim nächsten Beitritt, wie schon gebaut.
+- **Combat-Logging:** Wer in den letzten 15 s getroffen wurde oder selbst jemanden getroffen hat (egal wen, auch Polizei), gilt beim Verlassen als erledigt: Sachen fallen an der Stelle. Kein Karma, keine Sterne, keine Haft dafür. **(Nutzer, 2026-12-17)**
 
 ## Gleichzeitig
 - Mehrere helfen auf oder erledigen gleichzeitig: Die erste fertige Aktion zählt, die anderen brechen ab. **(Vorschlag)**
@@ -60,7 +61,7 @@ Zustände: **Steht → Am Boden → (Aufgeholfen | Erledigt | Festgenommen | Aus
 
 ## Zahlen
 Genaue Werte später in `Config/DownedConfig.luau` (Regel B13).
-- Am Boden: 30 s, Kriech-Tempo 3 **(Nutzer)**
+- Am Boden: 20 s (Nutzer, 2026-12-17), Kriech-Tempo 3 **(Nutzer)**
 - Erledigen-Knopf: 3 s halten, bis 6 Studs **(Nutzer: 3 s; Reichweite Vorschlag)**
 - Aufhelfen: siehe Offene Fragen
 - Krankenhaus-Gebühr: 10 % des Bargelds, höchstens 500 $, nie unter 0 **(Nutzer)**
